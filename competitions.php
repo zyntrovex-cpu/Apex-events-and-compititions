@@ -1,16 +1,14 @@
 <?php
 require_once __DIR__ . '/config/app.php';
 
-$pageTitle = 'All Karachi Table Tennis Leagues 2026 | APEX';
-$pageDescription = 'University & College table tennis leagues in Karachi, 4–6 & 11–13 Dec 2026. 10 categories, 6 campuses, free for spectators. Register 25 Nov – 1 Dec.';
+$pageTitle = 'Competition · All Karachi Table Tennis League 2026 | APEX';
+$pageDescription = "Karachi's college and university table tennis league. Sunday 20 Dec 2026, 12–5 PM at Al-Kawthar University. Free entry. Register now.";
 $pageSlug = 'league';
 
-// Where the registration form PDF and QR code should live. Admins upload these via
-// the admin → Media Library (or drop the files in uploads/forms/ via FTP).
+// Where the registration form PDF should live. Admins upload via Media Library
+// or drop into uploads/forms/ via FTP.
 $regFormPath = 'uploads/forms/apex-tt-league-registration-form.pdf';
 $regFormExists = is_file(APP_ROOT . '/' . $regFormPath);
-$qrPath = 'uploads/forms/apex-tt-payment-qr.png';
-$qrExists = is_file(APP_ROOT . '/' . $qrPath);
 
 include __DIR__ . '/includes/header.php';
 ?>
@@ -19,12 +17,12 @@ include __DIR__ . '/includes/header.php';
 <section class="hero">
   <div class="hero-inner reveal">
     <p class="eyebrow">APEX SPORTS · INAUGURAL SEASON · KARACHI</p>
-    <h1 class="disp">All Karachi Table Tennis Leagues</h1>
-    <p class="hero-dates"><b>4–6 &amp; 11–13 December 2026</b> · Friday to Sunday</p>
-    <p class="lead">Two leagues, one city, one title to win. APEX launches the All Karachi University Table Tennis League and the All Karachi College Table Tennis League, with team, singles and mixed doubles championships, played in a straight knockout format on 4–6 and 11–13 December 2026, Friday to Sunday. Registration runs from Wednesday 25 November to Tuesday 1 December 2026.</p>
+    <h1 class="disp">All Karachi Table Tennis League 2026</h1>
+    <p class="hero-dates"><b>Sunday 20 December 2026</b> · 12 PM – 5 PM · Al-Kawthar University, Gulshan-e-Iqbal</p>
+    <p class="lead">Karachi's first city-wide table tennis league for college and university students, organised by APEX Events &amp; Competitions and hosted by venue partner Al-Kawthar University. One day of straight knockout matches across five categories, played to official PTTF and ITTF rules with neutral umpires. Entry is free this season for students referred by their institute.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary btn-lg" href="#register">Register Your Team</a>
-      <a class="btn btn-outline-ivory btn-lg" href="#format">League Details</a>
+      <a class="btn btn-primary btn-lg" href="#register">Register Now</a>
+      <a class="btn btn-outline-ivory btn-lg" href="#format">View Categories</a>
     </div>
   </div>
 </section>
@@ -33,142 +31,144 @@ include __DIR__ . '/includes/header.php';
 <section class="section-sm" style="background:var(--panel);color:var(--ivory)">
   <div class="container">
     <ul style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;font-size:14.5px">
-      <li><b style="color:var(--orange)">4–6 &amp; 11–13 Dec 2026</b> — Two weekends: matches on Fridays, Saturdays and Sundays</li>
-      <li><b style="color:var(--orange)">5 categories</b> — Men's &amp; women's team and singles, plus mixed doubles, in each league</li>
-      <li><b style="color:var(--orange)">Format</b> — Straight knockout: win and advance, lose and you're out</li>
-      <li><b style="color:var(--orange)">Venues</b> — 6 leading university campuses across Karachi · free entry for spectators</li>
+      <li><b style="color:var(--orange)">Sunday 20 Dec 2026</b> — 12 PM – 5 PM · One-day league</li>
+      <li><b style="color:var(--orange)">5 categories</b> — Men's/Boys' &amp; Women's/Girls' Team and Singles, plus Mixed Doubles</li>
+      <li><b style="color:var(--orange)">Straight knockout</b> — Win and advance, lose and you're out · Best of three games</li>
+      <li><b style="color:var(--orange)">Al-Kawthar University</b> — Gulshan-e-Iqbal, Karachi · Free entry</li>
     </ul>
   </div>
 </section>
 
-<!-- Choose your league -->
+<!-- About the League -->
 <section class="section">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">CHOOSE YOUR LEAGUE</p>
-      <h2 class="disp">Two Leagues for Karachi's Best Players</h2>
-      <p class="lead">Each institution may enter all five categories of its league: team, singles and mixed doubles.</p>
+      <p class="eyebrow dark">ABOUT THE LEAGUE</p>
+      <h2 class="disp">One stage for Karachi's college and university players.</h2>
+      <p class="lead">The All Karachi Table Tennis League is Karachi's first city-wide table tennis league for college and university students. It is organised by APEX Events &amp; Competitions and hosted by our venue partner, Al-Kawthar University.</p>
+      <p class="lead">Karachi's campuses are full of talented players who rarely get a real stage. The league gives them one: a single day of straight knockout matches across five categories, played to official rules with neutral umpires, ending in an award ceremony where one player or team in each category is crowned Apex All Karachi Champion.</p>
     </div>
     <div class="grid grid-2 reveal">
       <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">All Karachi University Table Tennis League</h3>
-        <p class="text-slate" style="margin:0 0 14px">For universities and degree-awarding institutes in Karachi. Represent your campus against the city's best university players.</p>
-        <div style="display:grid;gap:8px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Who:</b> Enrolled undergraduate and postgraduate students</div>
-          <div><b style="color:var(--navy)">Categories:</b> Men's Team · Women's Team · Men's Singles · Women's Singles · Mixed Doubles</div>
-          <div><b style="color:var(--navy)">Dates:</b> Fri 4 – Sun 6 and Fri 11 – Sun 13 December 2026</div>
-          <div><b style="color:var(--navy)">Fees:</b> PKR 1,500 per team · PKR 1,500 per mixed pair · PKR 1,000 per singles player</div>
+        <h3 style="font-size:22px;margin:0 0 8px">Organiser</h3>
+        <p class="text-slate" style="margin:0 0 14px">APEX Events &amp; Competitions designs, runs and judges competitions across Karachi — creating experiences, managing competitions, celebrating excellence.</p>
+        <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
+          <div><b style="color:var(--navy)">Lead:</b> Muhammad Shahid, CEO</div>
+          <div><b style="color:var(--navy)">WhatsApp:</b> 0320 2051914 · 0325 2804916</div>
+          <div><b style="color:var(--navy)">Website:</b> apexcompetitions.org/table-tennis-league</div>
         </div>
-        <a class="btn btn-primary" href="#register" style="margin-top:18px;align-self:flex-start">Register for the University League</a>
       </article>
       <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">All Karachi College Table Tennis League</h3>
-        <p class="text-slate" style="margin:0 0 14px">For intermediate and A Level colleges in Karachi. The city's first dedicated college table tennis league.</p>
-        <div style="display:grid;gap:8px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Who:</b> Enrolled Intermediate (FA, FSc, ICS, I.Com) and A Level students</div>
-          <div><b style="color:var(--navy)">Categories:</b> Boys' Team · Girls' Team · Boys' Singles · Girls' Singles · Mixed Doubles</div>
-          <div><b style="color:var(--navy)">Dates:</b> Fri 4 – Sun 6 and Fri 11 – Sun 13 December 2026</div>
-          <div><b style="color:var(--navy)">Fees:</b> PKR 1,500 per team · PKR 1,500 per mixed pair · PKR 1,000 per singles player</div>
+        <h3 style="font-size:22px;margin:0 0 8px">Venue partner</h3>
+        <p class="text-slate" style="margin:0 0 14px">Al-Kawthar University is hosting the league on campus for the inaugural season — providing the hall, tables, officials' area and award stage for the day.</p>
+        <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
+          <div><b style="color:var(--navy)">Campus:</b> Al-Kawthar University</div>
+          <div><b style="color:var(--navy)">Address:</b> Street 9, Block 7, Main University Road, Gulshan-e-Iqbal, Karachi</div>
+          <div><b style="color:var(--navy)">Spectators:</b> Supporters are welcome — entry is free for everyone on event day</div>
         </div>
-        <a class="btn btn-primary" href="#register" style="margin-top:18px;align-self:flex-start">Register for the College League</a>
       </article>
     </div>
   </div>
 </section>
 
 <!-- Five ways to compete -->
-<section class="section section-panel" style="background:#fff">
+<section class="section section-panel" style="background:#fff" id="format">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">CATEGORIES</p>
+      <p class="eyebrow dark">CATEGORIES AND FORMAT</p>
       <h2 class="disp">Five Ways to Compete</h2>
-      <p class="lead">The same five categories run in both leagues: 10 categories and 10 champions in all.</p>
+      <p class="lead">Every category is played as a straight knockout: win and you move on, lose and you are out. Enter one category or several, as long as your matches don't clash.</p>
     </div>
     <div class="grid grid-3 reveal">
       <div class="feature">
         <h3>Men's / Boys' Team</h3>
-        <p>Teams of 2 players. An institution can enter more than one team. Each tie is best of three matches: two singles, then a doubles if needed. The first team to win two matches wins the tie.</p>
+        <p>Teams of 2 players from the same institution. Straight knockout — win and advance, lose and you're out.</p>
       </div>
       <div class="feature">
         <h3>Women's / Girls' Team</h3>
-        <p>A separate team championship for women and girls, with its own trophies, prizes and Finals Day slot.</p>
+        <p>A separate team championship for women and girls, with its own trophy, medals and Apex All Karachi Champion title.</p>
       </div>
       <div class="feature">
         <h3>Men's / Boys' Singles</h3>
-        <p>Any number of players per institution compete for the individual title and the Best Player award.</p>
+        <p>Individual players compete for the Men's/Boys' Singles title and a place on the podium.</p>
       </div>
       <div class="feature">
         <h3>Women's / Girls' Singles</h3>
-        <p>Any number of players per institution, in a separate women's draw with its own title.</p>
+        <p>A separate women's and girls' draw with its own title and own podium.</p>
       </div>
       <div class="feature">
         <h3>Mixed Doubles</h3>
-        <p>One man and one woman (or one boy and one girl) from the same institution play as a pair. Institutions can enter more than one pair.</p>
+        <p>One man and one woman (or one boy and one girl) from the same institution play as a pair.</p>
       </div>
       <div class="feature">
-        <h3>Professional Match Play</h3>
-        <p>Matches on competition tables with approved 40+ balls, run by qualified umpires.</p>
+        <h3>Official Match Play</h3>
+        <p>Matches follow the official Laws of Table Tennis (PTTF and ITTF). Neutral umpires officiate every match.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- How the leagues work -->
-<section class="section" id="format">
+<!-- How it runs -->
+<section class="section">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">FORMAT</p>
-      <h2 class="disp">How the Leagues Work</h2>
+      <p class="eyebrow dark">HOW IT RUNS</p>
+      <h2 class="disp">One Day, One Venue, One Champion per Category</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><div class="n">01</div><div><h3>Registration</h3><p>Institutions register teams and players and submit player documents.</p></div></div>
-      <div class="step"><div class="n">02</div><div><h3>Open draw · Tue 1 Dec</h3><p>A public draw sets the knockout bracket. Byes are given if entries are not a full 8, 16 or 32.</p></div></div>
-      <div class="step"><div class="n">03</div><div><h3>Weekend 1 · 4–6 Dec</h3><p>Friday: every pre-Round-of-16 match for both leagues at Host Campus 1. Saturday: University League Round of 16 at Host Campus 2. Sunday: College League Round of 16 at Host Campus 3.</p></div></div>
-      <div class="step"><div class="n">04</div><div><h3>Weekend 2 · 11–12 Dec</h3><p>Friday: quarter-finals for both leagues at Host Campus 4. Saturday: semi-finals for both leagues at Host Campus 5.</p></div></div>
-      <div class="step"><div class="n">05</div><div><h3>Finals Day · Sun 13 Dec</h3><p>Finals Day for both leagues at Host Campus 6 on Sunday: third-place play-offs, all finals and the awards ceremony.</p></div></div>
+      <div class="step"><div class="n">01</div><div><h3>Register</h3><p>Fill in the registration form online or on WhatsApp. Choose your category or categories, and add partner or team member names where needed.</p></div></div>
+      <div class="step"><div class="n">02</div><div><h3>Get referred</h3><p>Ask your college or university sports department to confirm your referral — this entitles you to free entry.</p></div></div>
+      <div class="step"><div class="n">03</div><div><h3>Confirmation &amp; fixtures</h3><p>Receive your confirmation and the knockout draw with your match times on WhatsApp before event day.</p></div></div>
+      <div class="step"><div class="n">04</div><div><h3>Check in · Sun 20 Dec, before 12 PM</h3><p>Arrive at Al-Kawthar University and check in with the APEX team. Doors open from 11:30.</p></div></div>
+      <div class="step"><div class="n">05</div><div><h3>Compete &amp; collect</h3><p>Knockout rounds from 12 PM, quarter-finals, semi-finals and finals through the afternoon, award ceremony by 5 PM with trophies, medals, certificates and winners' photos.</p></div></div>
     </div>
 
     <div class="reveal" style="margin-top:26px">
-      <p class="eyebrow dark">PATH TO THE FINAL</p>
-      <p class="lead" style="font-family:Archivo,sans-serif;font-stretch:108%;font-size:18px"><b>16 → 8 → 4 → 2 → 1</b> · Round of 16 · Quarter-finals · Semi-finals · Final · Champion</p>
-      <p class="text-slate">In each of the five categories of both leagues (10 in all), 16 qualify for the Round of 16, then 8, 4 and 2 advance, and 1 is crowned All Karachi Champion.</p>
+      <p class="eyebrow dark">MATCH RULES AT A GLANCE</p>
+      <p class="lead">Straight knockout · Best of three games per match (first to win 2 games wins the match) · Official Laws of Table Tennis (PTTF &amp; ITTF) · Neutral umpires · APEX provides tables, rackets and balls (bring your own racket if you prefer).</p>
     </div>
   </div>
 </section>
 
-<!-- Season schedule -->
+<!-- Event day schedule -->
 <section class="section section-panel" style="background:#fff">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">SEASON SCHEDULE</p>
-      <h2 class="disp">Two Weekends, Two Leagues, One Champion</h2>
-      <p class="lead">Matches are played on Fridays, Saturdays and Sundays across two weekends. After the opening Friday, each league plays its own Round of 16, then both leagues come together for the quarter-finals, semi-finals and Finals Day.</p>
+      <p class="eyebrow dark">EVENT DAY SCHEDULE</p>
+      <h2 class="disp">Sunday 20 December 2026</h2>
+      <p class="lead">Matches are played across the afternoon at Al-Kawthar University. Exact match times for every tie are shared with registered players along with the draw.</p>
     </div>
     <div class="reveal" style="overflow-x:auto">
-      <table class="tbl" style="min-width:640px">
-        <thead><tr><th>Day</th><th>Host campus</th><th>What's played</th></tr></thead>
+      <table class="tbl" style="min-width:600px">
+        <thead><tr><th>Time</th><th>What happens</th></tr></thead>
         <tbody>
-          <tr><td><b>Day 1 · Fri 4 Dec</b></td><td>To be announced</td><td>All pre-Round-of-16 matches, both leagues, team and singles</td></tr>
-          <tr><td><b>Day 2 · Sat 5 Dec</b></td><td>To be announced</td><td>University League Round of 16: 8 ties, 16 → 8</td></tr>
-          <tr><td><b>Day 3 · Sun 6 Dec</b></td><td>To be announced</td><td>College League Round of 16: 8 ties, 16 → 8</td></tr>
-          <tr><td><b>Day 4 · Fri 11 Dec</b></td><td>To be announced</td><td>Quarter-finals, both leagues: 8 → 4</td></tr>
-          <tr><td><b>Day 5 · Sat 12 Dec</b></td><td>To be announced</td><td>Semi-finals, both leagues: 4 → 2</td></tr>
-          <tr><td><b>Day 6 · Sun 13 Dec</b></td><td>To be announced</td><td>FINALS DAY: third-place play-offs, all finals (2 → 1), trophy and awards ceremony</td></tr>
+          <tr><td><b>Before 12 PM</b></td><td>Player check-in at Al-Kawthar University · doors open from 11:30</td></tr>
+          <tr><td><b>12 PM</b></td><td>First serve · knockout rounds begin in all five categories</td></tr>
+          <tr><td><b>Through the afternoon</b></td><td>Quarter-finals, semi-finals and finals</td></tr>
+          <tr><td><b>By 5 PM</b></td><td>Award ceremony: trophies, medals, certificates and winners' photos</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="text-slate" style="margin-top:14px">Exact match times and venues for every tie are published with the fixtures on Tuesday 1 December. Daily playing hours will be announced soon.</p>
+    <p class="text-slate" style="margin-top:14px">Exact match times are shared with registered players along with the draw.</p>
   </div>
 </section>
 
-<!-- Venues -->
+<!-- Venue -->
 <section class="section">
   <div class="container reveal" style="max-width:860px">
-    <p class="eyebrow dark">VENUES</p>
-    <h2 class="disp">Six Match Days, Six University Campuses</h2>
-    <p class="lead">The leagues travel the city. Each of the six match days is hosted by a different leading Karachi university, so every host campus gets its own day of top-level table tennis.</p>
-    <p class="lead">Friday 4 December is the biggest day, with every pre-Round-of-16 match for both leagues. The number of tables at each host campus will be announced soon. College League days give college players a chance to experience university sport.</p>
-    <div class="alert info"><p><b>Note:</b> Name a host university only after it has confirmed in writing.</p></div>
+    <p class="eyebrow dark">VENUE</p>
+    <h2 class="disp">Al-Kawthar University, Gulshan-e-Iqbal</h2>
+    <p class="lead">The entire league is hosted on campus at Al-Kawthar University — our venue partner for the inaugural season. Supporters are welcome: friends, family and classmates can watch every match free of charge.</p>
+    <div class="grid grid-2 reveal" style="margin-top:14px">
+      <div class="feature">
+        <h3>Getting there</h3>
+        <p>Street 9, Block 7, Main University Road, Gulshan-e-Iqbal, Karachi. Easy access from across the city; parking is available on campus.</p>
+      </div>
+      <div class="feature">
+        <h3>On the day</h3>
+        <p>Players: check in with APEX staff before 12 PM to confirm your entry and receive your first match time. Supporters: entry is free; please follow university security instructions on arrival.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -178,65 +178,56 @@ include __DIR__ . '/includes/header.php';
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
       <p class="eyebrow dark">ELIGIBILITY</p>
       <h2 class="disp">Who Can Play</h2>
-      <p class="lead">Every player is checked against their documents before their first match.</p>
+      <p class="lead">Open to students currently enrolled at a college or university in Karachi. Every player's details are confirmed at check-in against their student ID.</p>
     </div>
     <div class="grid grid-3 reveal">
       <article class="card" style="padding:24px">
-        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">University players</h3>
+        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">College and university players</h3>
         <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.5px;color:var(--slate)">
-          <li>• Currently enrolled in an undergraduate or postgraduate programme at a university campus in Karachi</li>
-          <li>• Valid university student ID card</li>
-          <li>• A player may represent only one university in the season</li>
+          <li>• Currently enrolled at a college or university in Karachi</li>
+          <li>• Valid student ID card (bring it on event day)</li>
+          <li>• College players: also carry a CNIC or B-Form</li>
         </ul>
       </article>
       <article class="card" style="padding:24px">
-        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">College players</h3>
+        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">Team and partner rules</h3>
         <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.5px;color:var(--slate)">
-          <li>• Currently enrolled in Intermediate (FA, FSc, ICS, I.Com) or A Level at a college in Karachi</li>
-          <li>• Valid college ID card, plus B-Form or CNIC</li>
-          <li>• No age limit</li>
+          <li>• <b>Team:</b> 2 players from the same institution</li>
+          <li>• <b>Singles:</b> 1 player</li>
+          <li>• <b>Mixed Doubles:</b> 2 players — one man/boy and one woman/girl, both from the same institution</li>
+          <li>• A player represents only one institution for this league</li>
         </ul>
       </article>
       <article class="card" style="padding:24px">
-        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">Every team</h3>
+        <h3 style="font-size:18px;color:var(--orange-dark);margin:0 0 10px">Kit and equipment</h3>
         <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.5px;color:var(--slate)">
-          <li>• 2 players, both from the same institution. An institution can enter more than one team, and a player can play for only one team per category</li>
-          <li>• A team manager or coach from the institution's staff, present at every tie</li>
-          <li>• Team kit in matching colours, with non-marking sports shoes</li>
-          <li>• APEX provides tables, rackets and balls</li>
+          <li>• Matching kit for teams and mixed doubles pairs (same shirt and shorts colours)</li>
+          <li>• Non-marking sports shoes</li>
+          <li>• APEX provides tables, rackets, balls and neutral umpires</li>
+          <li>• Players are welcome to bring their own rackets</li>
         </ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- Key dates & fees -->
+<!-- Entry fee -->
 <section class="section">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">KEY DATES &amp; FEES</p>
-      <h2 class="disp">Registration Deadlines</h2>
+      <p class="eyebrow dark">ENTRY FEE</p>
+      <h2 class="disp">Free this Season</h2>
+      <p class="lead">Entry is free this season for students referred by their institute. The regular fees are waived — no payment is needed when your referral is confirmed by the teacher-in-charge's signature and the institution stamp on your form.</p>
     </div>
     <div class="reveal" style="overflow-x:auto">
-      <table class="tbl" style="min-width:600px">
-        <thead><tr><th>Milestone</th><th>Date</th><th>Notes</th></tr></thead>
+      <table class="tbl" style="min-width:420px">
+        <thead><tr><th>Event</th><th>Regular fee</th><th>This season</th></tr></thead>
         <tbody>
-          <tr><td><b>Registration opens</b></td><td>Wednesday 25 November 2026</td><td>Both leagues</td></tr>
-          <tr><td><b>Registration closes</b></td><td>Tuesday 1 December 2026</td><td>Both leagues</td></tr>
-          <tr><td><b>Open draw &amp; fixtures</b></td><td>Tuesday 1 December 2026</td><td>Streamed live</td></tr>
-          <tr><td><b>League begins</b></td><td>Friday 4 December 2026</td><td>Host Campus 1</td></tr>
-          <tr><td><b>Finals Day &amp; awards</b></td><td>Sunday 13 December 2026</td><td>Host Campus 6 (to be announced)</td></tr>
+          <tr><td><b>Singles</b></td><td style="text-decoration:line-through;color:var(--slate)">Rs 500</td><td><b style="color:var(--orange-dark)">Free</b></td></tr>
+          <tr><td><b>Doubles</b></td><td style="text-decoration:line-through;color:var(--slate)">Rs 1,000</td><td><b style="color:var(--orange-dark)">Free</b></td></tr>
+          <tr><td><b>Team</b></td><td style="text-decoration:line-through;color:var(--slate)">Rs 1,000</td><td><b style="color:var(--orange-dark)">Free</b></td></tr>
         </tbody>
       </table>
-    </div>
-
-    <div class="reveal" style="margin-top:22px">
-      <h3 style="color:var(--orange-dark);font-size:18px;margin:0 0 10px">Entry fees (same for both leagues)</h3>
-      <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:15px">
-        <li>• <b>Team:</b> PKR 1,500 per team</li>
-        <li>• <b>Mixed doubles:</b> PKR 1,500 per pair</li>
-        <li>• <b>Singles:</b> PKR 1,000 per player</li>
-      </ul>
     </div>
   </div>
 </section>
@@ -245,63 +236,56 @@ include __DIR__ . '/includes/header.php';
 <section class="section section-panel" style="background:#fff" id="register">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:12px">
-      <p class="eyebrow dark">REGISTER YOUR INSTITUTION</p>
-      <h2 class="disp">Download, Pay, Send</h2>
-      <p class="lead">Registration runs from Wednesday 25 November to Tuesday 1 December 2026. Download the team registration form: one form per entry (a team, a singles player or a mixed doubles pair).</p>
+      <p class="eyebrow dark">REGISTER FOR THE LEAGUE</p>
+      <h2 class="disp">One form per entry</h2>
+      <p class="lead">A team, a singles player or a mixed doubles pair, in any of the five categories. Places are limited, so submit as early as possible on WhatsApp or online.</p>
     </div>
 
     <div class="register-grid reveal">
       <div class="register-card">
-        <h3>How to send the form</h3>
+        <h3>How to register</h3>
         <ol>
-          <li>Download the team registration form</li>
-          <li>Fill it in and pay the entry fee by QR code</li>
-          <li>Send the completed form, a picture of each player's student ID card and the payment screenshot to <a href="mailto:<?= e(setting('contact_email')) ?>"><?= e(setting('contact_email')) ?></a> or WhatsApp 0320 2051914 / 0325 2804916</li>
-          <li>APEX confirms your entry once payment is received</li>
+          <li>Fill in the registration form at <a href="mailto:<?= e(setting('contact_email')) ?>">apexcompetitions.org/table-tennis-league</a>, or download the printable PDF form.</li>
+          <li>Choose your category or categories, and add partner or team member names where needed.</li>
+          <li>Ask your college or university sports department to confirm your referral — their signature and stamp on the form waives the fee.</li>
+          <li>Receive your confirmation and fixtures on WhatsApp before event day.</li>
         </ol>
-        <p class="text-slate" style="margin:0 0 14px;font-size:13.5px"><b>Deadline:</b> Tuesday 1 December 2026 · <b>Note:</b> One form per entry (a team, a singles player or a mixed doubles pair).</p>
+        <p class="text-slate" style="margin:0 0 14px;font-size:13.5px"><b>Questions about registration:</b> WhatsApp 0320 2051914 or 0325 2804916.</p>
         <?php if ($regFormExists): ?>
           <a class="btn btn-primary btn-lg" href="<?= e($regFormPath) ?>" download>Download Registration Form (PDF)</a>
         <?php else: ?>
-          <a class="btn btn-primary btn-lg" href="#" onclick="alert('The registration form will be available shortly. In the meantime, please WhatsApp us on 0320 2051914 or 0325 2804916 for a copy.');return false;">Download Registration Form (PDF)</a>
-          <p style="margin:10px 0 0;font-size:12.5px;color:var(--slate)"><i>Admin: upload the PDF to <code>uploads/forms/apex-tt-league-registration-form.pdf</code> or via the Media Library.</i></p>
+          <a class="btn btn-primary btn-lg" href="https://wa.me/923202051914?text=I%20want%20to%20register%20for%20the%20All%20Karachi%20Table%20Tennis%20League%202026" target="_blank" rel="noopener">Register on WhatsApp</a>
+          <p style="margin:10px 0 0;font-size:12.5px;color:var(--slate)"><i>Admin: upload the PDF to <code>uploads/forms/apex-tt-league-registration-form.pdf</code> to show a direct download button here.</i></p>
         <?php endif; ?>
       </div>
 
-      <div class="qr-card">
-        <div class="qr-box">
-          <?php if ($qrExists): ?>
-            <img src="<?= e($qrPath) ?>" alt="APEX payment QR code">
-          <?php else: ?>
-            <div class="qr-placeholder">QR CODE<br><span style="font-size:10px;opacity:.7">Upload as uploads/forms/apex-tt-payment-qr.png</span></div>
-          <?php endif; ?>
-        </div>
-        <div>
-          <h3>Pay by QR code</h3>
-          <p>Scan the APEX payment QR code with any banking app to pay the entry fee. The same code is printed in Section C of the form.</p>
-          <p><b class="gold">Account title:</b> Sultan Salahuddin – 2278</p>
-          <p><b class="gold">Fees:</b> PKR 1,500 per team or mixed pair · PKR 1,000 per singles player</p>
-          <p style="opacity:.75;font-size:12.5px">Attach the payment screenshot with the form. Entry fees are non-refundable.</p>
-        </div>
+      <div class="register-card" style="background:var(--navy);color:var(--ivory);border-color:var(--navy)">
+        <h3 style="color:var(--ivory)">Before you submit</h3>
+        <ul style="list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:8px;color:var(--mist);font-size:14.5px;line-height:1.55">
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> One form per entry (team, singles player or mixed doubles pair)</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Student ID card picture for every player</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Institution stamp and teacher-in-charge's signature</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> B-Form or CNIC (college players)</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Matching kit colours agreed with your partner/team</li>
+        </ul>
+        <p style="color:var(--mist);font-size:13.5px;margin:0"><b style="color:var(--yellow-accent)">Contact:</b><br>WhatsApp 0320 2051914 or 0325 2804916<br>apexcompetitions.org/table-tennis-league</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Prizes & recognition -->
+<!-- Awards -->
 <section class="section">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">PRIZES &amp; RECOGNITION</p>
-      <h2 class="disp">What's at Stake</h2>
+      <p class="eyebrow dark">AWARDS</p>
+      <h2 class="disp">One Title: Apex All Karachi Champion</h2>
+      <p class="lead">Every category ends with one champion, presented at the award ceremony at the end of event day. Official winners' photos are shared on APEX channels.</p>
     </div>
     <div class="grid grid-3 reveal">
-      <div class="feature"><h3>Champions' Trophies</h3><p>Trophies for the champions, runners-up and third-place finishers in all 10 categories.</p></div>
-      <div class="feature"><h3>Medals</h3><p>Gold, silver and bronze medals for players in every category.</p></div>
-      <div class="feature"><h3>Prize Money</h3><p>Prize money for the team and singles champions in each league, to be announced soon.</p></div>
-      <div class="feature"><h3>Best Player Awards</h3><p>Best Player of the League awards for men and women in both leagues.</p></div>
-      <div class="feature"><h3>Certificates for All</h3><p>Every registered player receives an official APEX participation certificate.</p></div>
-      <div class="feature"><h3>Media Coverage</h3><p>Results, photos and highlights on APEX channels, shared with consent.</p></div>
+      <div class="feature"><h3>Trophies</h3><p>Trophies for the champions in every category.</p></div>
+      <div class="feature"><h3>Medals</h3><p>Medals for podium finishers in every category.</p></div>
+      <div class="feature"><h3>Certificates</h3><p>Participation certificates for every registered player.</p></div>
     </div>
   </div>
 </section>
@@ -309,20 +293,32 @@ include __DIR__ . '/includes/header.php';
 <!-- Rules & fair play -->
 <section class="section section-panel" style="background:#fff">
   <div class="container reveal" style="max-width:860px">
-    <p class="eyebrow dark">RULES &amp; FAIR PLAY</p>
+    <p class="eyebrow dark">RULES &amp; REGULATIONS</p>
     <h2 class="disp">Fair Matches, Every Time</h2>
-    <p class="lead">The leagues follow the international Laws of Table Tennis, with APEX league rules for eligibility, scheduling and conduct. The full rulebook is shared with every registered institution.</p>
+    <p class="lead">The league follows the international Laws of Table Tennis of the Pakistan Table Tennis Federation (PTTF) and the International Table Tennis Federation (ITTF), with APEX league rules for check-in and conduct.</p>
     <ul style="list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;font-size:15px;color:var(--slate)">
-      <li>• Team ties are best of three matches (two singles, then a doubles if needed). Each match is best of three games, each played to 11 points (win by 2).</li>
-      <li>• Qualified umpires officiate every match. A tournament referee rules on any dispute.</li>
-      <li>• Player eligibility is checked against original documents before each team's first tie.</li>
-      <li>• Every round is knockout: the loser of each tie is eliminated. There are no replays.</li>
-      <li>• Teams and players from the same institution are placed in different halves of the draw where possible.</li>
-      <li>• Teams and players must report to the host venue 30 minutes before their scheduled match time. Late arrivals may have their registration cancelled by APEX.</li>
-      <li>• Queries go to the tournament referee in writing after the match; the time limit is to be announced.</li>
-      <li>• Respect for opponents, umpires and spectators at all times. Misconduct can lead to disqualification.</li>
-      <li>• Separate women's and girls' events, with female officials and staff present.</li>
+      <li>• All matches are played under the official Laws of Table Tennis of the PTTF and ITTF.</li>
+      <li>• Straight knockout format: the winner advances and the loser is out of that category. There are no replays.</li>
+      <li>• Each match is best of three games (the first to win two games wins the match).</li>
+      <li>• Players in a team or mixed doubles pair must wear matching kit (same shirt and shorts colours) with non-marking sports shoes.</li>
+      <li>• APEX Competitions provides the tables, rackets, balls and neutral umpires for every match.</li>
+      <li>• Players must report to Al-Kawthar University 30 minutes before their scheduled match time. If they arrive late, APEX Competitions may cancel their registration.</li>
+      <li>• Respect for opponents, umpires and spectators at all times. Misconduct may lead to a warning, penalty, disqualification or removal from the venue.</li>
     </ul>
+
+    <div class="reveal" style="margin-top:26px">
+      <p class="eyebrow dark">TERMS &amp; CONDITIONS</p>
+      <p class="text-slate" style="margin:6px 0 10px">By registering, we agree that:</p>
+      <ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px;color:var(--slate)">
+        <li>• Every player listed is a currently enrolled student of the institution named above, meets the eligibility rules and plays for no other institution in this league.</li>
+        <li>• All information and documents given with this form are true and complete.</li>
+        <li>• Every player is referred by their institution, which entitles them to free entry.</li>
+        <li>• Every player will maintain discipline and good sportsmanship at all times and follow the league's code of conduct, the decisions of the umpires and the Referee, and the rules of the venue.</li>
+        <li>• APEX Competitions may photograph, film and livestream matches and use the footage to promote the league.</li>
+        <li>• APEX Competitions may change the schedule, venue or rules if needed, and will inform the players.</li>
+      </ul>
+      <p class="text-slate" style="margin-top:12px;font-size:13.5px"><b>If any of these conditions is not met, APEX Competitions has the right to cancel the registration at any stage of the league.</b></p>
+    </div>
   </div>
 </section>
 
@@ -332,8 +328,8 @@ include __DIR__ . '/includes/header.php';
     <div class="cta-band reveal">
       <div>
         <p class="eyebrow">SPONSORSHIP</p>
-        <h2 class="disp">Sponsor the First All Karachi Table Tennis Leagues</h2>
-        <p>Put your brand on Karachi's first university and college table tennis leagues, on 4–6 and 11–13 December 2026: on the tables, the team shirts, the trophies and every livestream.</p>
+        <h2 class="disp">Sponsor the All Karachi Table Tennis League</h2>
+        <p>Put your brand in front of Karachi's students on the poster, at the venue, on stage at the award ceremony and across our online coverage. Packages start at <b>PKR 15,000</b>. Contact us on WhatsApp 0320 2051914 or 0325 2804916 for the sponsorship proposal.</p>
       </div>
       <a class="btn btn-primary" href="contact.php?subject=Sponsorship">Enquire About Sponsorship</a>
     </div>
@@ -345,35 +341,31 @@ include __DIR__ . '/includes/header.php';
   <div class="container" style="max-width:920px">
     <div class="reveal" style="margin-bottom:24px">
       <p class="eyebrow dark">FAQ</p>
-      <h2 class="disp">Questions About the Leagues</h2>
+      <h2 class="disp">Questions About the League</h2>
     </div>
 
     <?php
     $faqs = [
-      ['Can one institution enter more than one team?',
-       'Yes. An institution can enter as many teams as it likes in each team category, plus any number of singles players and mixed doubles pairs. Each team, player or pair pays its own entry fee. A player can play for only one team in each category, and teams from the same institution are placed in different halves of the draw where possible, so they don\'t meet in the early rounds.'],
-      ['Who can play mixed doubles?',
-       'Any eligible man and woman (or boy and girl) from the same institution. They can also play in their team and singles events.'],
-      ['Are any matches on weekdays?',
-       'Only on Fridays. All matches are on 4–6 and 11–13 December 2026, Friday to Sunday. Every match before the Round of 16 is on Friday 4 December. The University League Round of 16 is on Saturday 5 December and the College League Round of 16 on Sunday 6 December.'],
-      ['What if a player has an exam on a match day?',
-       'Tell APEX when you register and we will try to schedule your ties around exams. Because teams have 2 players, please plan ahead so both players are available on match days.'],
-      ['What happens if we lose our first tie?',
-       'In a knockout, the losing team or player is out of that category. You can still compete in your other categories.'],
-      ['How is the draw made?',
-       'Through an open public draw, held in front of team managers and streamed live, so every institution can see it is fair. Byes are drawn the same way.'],
-      ['Our college has A Level and Intermediate students. Can they play together?',
-       'Yes. Both count as college students, provided they have a valid college ID.'],
-      ['Do we need our own table and balls?',
-       'No. APEX provides competition tables, rackets and approved 40+ balls.'],
-      ['Where are matches played?',
-       'Each of the six match days is at a different leading university campus in Karachi, listed in the schedule and in the fixtures published on Tuesday 1 December. If a venue changes, every team manager is told in advance; the notice period is to be announced.'],
-      ['Do visiting players get access to the host campus?',
-       'Yes. Registered players, team managers and officials are on the host university\'s guest list. Players should carry their student ID for campus entry.'],
-      ['Are the matches open to spectators?',
-       'Yes. Entry is free for everyone: students, parents and fans are all welcome at every match day. Please carry an ID card for campus entry. Finals Day will also be livestreamed on APEX channels.'],
-      ['How do we pay the entry fee?',
-       'Scan the APEX payment QR code (account title: Sultan Salahuddin – 2278) and keep the payment screenshot. Entry fees are non-refundable; your place is confirmed once payment is received.'],
+      ['Who can take part?',
+       'Students of colleges and universities in Karachi.'],
+      ['Does it cost anything?',
+       'No. Entry is free this season for students referred by their institute.'],
+      ['Can I enter more than one category?',
+       'Yes, as long as your matches don\'t clash. The draw is shared before event day.'],
+      ['Do I need my own racket?',
+       'No. APEX provides tables, rackets and balls. You may bring your own racket if you prefer.'],
+      ['What format is used?',
+       'Straight knockout in every category, under the official Laws of Table Tennis (PTTF and ITTF), with neutral umpires. Each match is best of three games.'],
+      ['Can friends and family come to watch?',
+       'Yes. Supporters are welcome at Al-Kawthar University on event day.'],
+      ['How will I get my fixtures?',
+       'Your draw and match times are sent on WhatsApp after you register.'],
+      ['What time do I need to arrive?',
+       'Check in before 12 PM so you don\'t miss your first match. Doors open from 11:30 and the first serve is at 12 PM sharp. Players must report 30 minutes before their scheduled match time.'],
+      ['What should I bring on the day?',
+       'Your student ID card (and CNIC or B-Form for college players), matching kit with your partner/team if you are entered in Team or Mixed Doubles, and non-marking sports shoes.'],
+      ['How is "referred by institute" confirmed?',
+       'Your registration form includes a section for the teacher-in-charge\'s signature and the institution stamp. When that section is completed, your free-entry place is confirmed.'],
     ];
     foreach ($faqs as $f): ?>
       <details class="acc">
@@ -387,11 +379,11 @@ include __DIR__ . '/includes/header.php';
 <!-- Final CTA -->
 <section class="section">
   <div class="container reveal" style="max-width:860px;text-align:center">
-    <p class="eyebrow dark">REGISTER YOUR INSTITUTION</p>
-    <h2 class="disp">Registration closes Tuesday 1 December 2026.</h2>
-    <p class="lead">Download the team registration form, pay by QR code and send it back on WhatsApp or by email. Questions? WhatsApp us on <a href="https://wa.me/923202051914">0320 2051914</a> or <a href="https://wa.me/923252804916">0325 2804916</a>.</p>
+    <p class="eyebrow dark">REGISTER FOR THE LEAGUE</p>
+    <h2 class="disp">One day. Five categories. One champion each.</h2>
+    <p class="lead">Submit your entry as early as possible — places are limited. WhatsApp us on <a href="https://wa.me/923202051914">0320 2051914</a> or <a href="https://wa.me/923252804916">0325 2804916</a>, or register at <a href="<?= e(setting('site_url','https://apexcompetitions.org')) ?>">apexcompetitions.org/table-tennis-league</a>.</p>
     <div class="hero-actions" style="justify-content:center">
-      <a class="btn btn-primary btn-lg" href="#register">Register Your Team</a>
+      <a class="btn btn-primary btn-lg" href="#register">Register Now</a>
       <a class="btn btn-navy btn-lg" href="contact.php">Talk to APEX</a>
     </div>
   </div>

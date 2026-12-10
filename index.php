@@ -1,8 +1,8 @@
 <?php
 require_once __DIR__ . '/config/app.php';
 
-$pageTitle = 'All Karachi Table Tennis Leagues 2026 | APEX';
-$pageDescription = 'University & College table tennis leagues in Karachi, 4–6 & 11–13 Dec 2026. 10 categories, 6 campuses, free for spectators. Register 25 Nov – 1 Dec.';
+$pageTitle = 'All Karachi Table Tennis League 2026 | Free Entry | APEX Events & Competitions';
+$pageDescription = "Karachi's college and university table tennis league. Sunday 20 Dec 2026, 12–5 PM at Al-Kawthar University. Free entry. Register now.";
 $pageSlug = 'home';
 
 include __DIR__ . '/includes/header.php';
@@ -14,27 +14,27 @@ include __DIR__ . '/includes/header.php';
     <div class="hero-league-grid">
 
       <div class="hero-league-text reveal">
-        <p class="eyebrow">APEX SPORTS · INAUGURAL SEASON · KARACHI</p>
-        <h1 class="disp hero-league-title">All Karachi Table Tennis <span class="accent-orange">League</span></h1>
-        <p class="hero-league-sub">University League · College League · 10 categories, one title to win: <b>All Karachi Champion</b></p>
-        <p class="lead hero-league-lead">Karachi's first dedicated university and college table tennis leagues. Team, singles and mixed doubles championships in a straight knockout format across two weekends.</p>
+        <p class="eyebrow">APEX SPORTS · PRESENTED BY APEX · VENUE PARTNER AL-KAWTHAR UNIVERSITY</p>
+        <h1 class="disp hero-league-title">All Karachi Table Tennis <span class="accent-orange">League 2026</span></h1>
+        <p class="hero-league-sub">Karachi's college and university players, one day of knockout table tennis, one title: <b>Apex All Karachi Champion</b></p>
+        <p class="lead hero-league-lead">Bring your best game. APEX Events &amp; Competitions is bringing Karachi's student players together at Al-Kawthar University for a city-wide knockout league. Five categories, trophies, medals and certificates — and one champion's title. Entry is free, so all you need is your racket and your nerve.</p>
 
         <ul class="hero-info">
           <li>
-            <span class="hero-info-label">LEAGUE EVENT</span>
-            <span class="hero-info-value">4–6 &amp; 11–13 December 2026</span>
-            <span class="hero-info-sub">Friday to Sunday · 6 university campuses</span>
+            <span class="hero-info-label">EVENT DAY</span>
+            <span class="hero-info-value">Sunday 20 December 2026</span>
+            <span class="hero-info-sub">12 PM – 5 PM · Doors open from 11:30</span>
           </li>
           <li>
-            <span class="hero-info-label">REGISTRATION</span>
-            <span class="hero-info-value">25 November – 1 December</span>
-            <span class="hero-info-sub">Wednesday to Tuesday · Open now</span>
+            <span class="hero-info-label">VENUE · FREE ENTRY</span>
+            <span class="hero-info-value">Al-Kawthar University</span>
+            <span class="hero-info-sub">Gulshan-e-Iqbal, Karachi · Free for referred students</span>
           </li>
         </ul>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="competitions.php#register">Register Your Team</a>
-          <a class="btn btn-outline-ivory btn-lg" href="competitions.php">League Details</a>
+          <a class="btn btn-primary btn-lg" href="competitions.php#register">Register Now</a>
+          <a class="btn btn-outline-ivory btn-lg" href="competitions.php">View Categories</a>
         </div>
       </div>
 
@@ -66,25 +66,15 @@ include __DIR__ . '/includes/header.php';
 
           <!-- Isometric table (viewed slightly from above) -->
           <g>
-            <!-- Table top with centre line -->
             <polygon points="90,230 350,230 400,290 40,290" fill="url(#tableTop)" stroke="#5AA1FF" stroke-width="1.5"/>
-            <!-- Centre line (lane) -->
             <line x1="220" y1="230" x2="220" y2="290" stroke="#9CC7FF" stroke-width="1.5" opacity=".6"/>
-            <!-- White table edge -->
             <polyline points="90,230 350,230 400,290 40,290 90,230" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".85"/>
-
-            <!-- Side thickness -->
             <polygon points="40,290 400,290 400,300 40,300" fill="url(#tableSide)"/>
-
-            <!-- Legs (simple trapezoids) -->
             <polygon points="70,300 100,300 105,370 75,370" fill="#0A1A3A"/>
             <polygon points="340,300 370,300 365,370 335,370" fill="#0A1A3A"/>
             <polygon points="195,300 245,300 240,340 200,340" fill="#0A1A3A" opacity=".65"/>
-
-            <!-- Net posts -->
             <rect x="85" y="190" width="6" height="42" rx="2" fill="#F0F2F5"/>
             <rect x="349" y="190" width="6" height="42" rx="2" fill="#F0F2F5"/>
-            <!-- Net mesh -->
             <rect x="91" y="194" width="258" height="38" fill="rgba(240,242,245,.08)" stroke="#F0F2F5" stroke-width="1"/>
             <g stroke="#F0F2F5" stroke-width=".5" opacity=".55">
               <line x1="91" y1="202" x2="349" y2="202"/>
@@ -103,17 +93,13 @@ include __DIR__ . '/includes/header.php';
               <line x1="305" y1="194" x2="305" y2="232"/>
               <line x1="325" y1="194" x2="325" y2="232"/>
             </g>
-            <!-- Net top band -->
             <rect x="85" y="190" width="270" height="6" fill="#FFFFFF" opacity=".9"/>
           </g>
 
-          <!-- Ball with trajectory arc and shadow -->
           <g opacity=".4">
             <path d="M 110 230 Q 170 60 290 140" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="4 5"/>
           </g>
-          <!-- Ball shadow on table -->
           <ellipse cx="300" cy="250" rx="18" ry="3" fill="#0A1422" opacity=".55"/>
-          <!-- The ball itself, in flight above the table -->
           <circle cx="290" cy="140" r="18" fill="url(#ballGrad)"/>
           <circle cx="290" cy="140" r="18" fill="none" stroke="#FFFFFF" stroke-width=".8" opacity=".5"/>
           <circle cx="284" cy="134" r="4" fill="#FFFFFF" opacity=".7"/>
@@ -135,62 +121,62 @@ include __DIR__ . '/includes/header.php';
 <section class="section">
   <div class="container reveal" style="max-width:860px">
     <p class="eyebrow dark">AT A GLANCE</p>
-    <h2 class="disp">Two leagues, one city, one title to win.</h2>
-    <p class="lead">APEX launches the All Karachi University Table Tennis League and the All Karachi College Table Tennis League, with team, singles and mixed doubles championships, played in a straight knockout format on 4–6 and 11–13 December 2026, Friday to Sunday. Registration runs from Wednesday 25 November to Tuesday 1 December 2026.</p>
+    <h2 class="disp">One city, one day, one champion per category.</h2>
+    <p class="lead">The All Karachi Table Tennis League is Karachi's first city-wide table tennis league for college and university students. A single day of straight knockout matches across five categories, played to official PTTF and ITTF rules with neutral umpires, ending in an award ceremony where one player or team in each category is crowned Apex All Karachi Champion.</p>
   </div>
 
   <div class="container">
     <div class="grid grid-4 reveal" style="margin-top:24px">
       <div class="feature">
-        <h3>4–6 &amp; 11–13 Dec 2026</h3>
-        <p>Two weekends. Matches on Fridays, Saturdays and Sundays.</p>
+        <h3>Sunday 20 Dec 2026</h3>
+        <p>12 PM – 5 PM. One-day city-wide league at Al-Kawthar University.</p>
       </div>
       <div class="feature">
-        <h3>10 categories</h3>
-        <p>Men's &amp; women's team and singles, plus mixed doubles, in each league.</p>
+        <h3>5 categories</h3>
+        <p>Men's &amp; women's Team and Singles, plus Mixed Doubles.</p>
       </div>
       <div class="feature">
         <h3>Straight knockout</h3>
-        <p>Win and advance, lose and you're out — 16 → 8 → 4 → 2 → 1 Champion.</p>
+        <p>Win and advance, lose and you're out — best of three games per match.</p>
       </div>
       <div class="feature">
-        <h3>6 university campuses</h3>
-        <p>Matches travel the city · free entry for spectators.</p>
+        <h3>Free entry</h3>
+        <p>Regular fees waived this season for institute-referred students.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Two leagues -->
+<!-- Two-card section: About the league + Event day -->
 <section class="section section-panel" style="background:#fff">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">CHOOSE YOUR LEAGUE</p>
-      <h2 class="disp">Two Leagues for Karachi's Best Players</h2>
-      <p class="lead">Each institution may enter all five categories of its league: team, singles and mixed doubles.</p>
+      <p class="eyebrow dark">THE LEAGUE</p>
+      <h2 class="disp">Karachi's first city-wide student table tennis league.</h2>
+      <p class="lead">Organised by APEX Events &amp; Competitions and hosted by venue partner Al-Kawthar University — a day built to give talented campus players a real stage.</p>
     </div>
     <div class="grid grid-2 reveal">
       <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">All Karachi University Table Tennis League</h3>
-        <p class="text-slate" style="margin:0 0 14px">For universities and degree-awarding institutes in Karachi. Represent your campus against the city's best university players.</p>
+        <h3 style="font-size:22px;margin:0 0 8px">Who can take part</h3>
+        <p class="text-slate" style="margin:0 0 14px">Open to students currently enrolled at a college or university in Karachi. Enter one category or several, as long as your matches don't clash.</p>
         <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Who:</b> Enrolled undergraduate and postgraduate students</div>
-          <div><b style="color:var(--navy)">Categories:</b> Men's Team · Women's Team · Men's Singles · Women's Singles · Mixed Doubles</div>
-          <div><b style="color:var(--navy)">Dates:</b> Fri 4 – Sun 6 and Fri 11 – Sun 13 December 2026</div>
-          <div><b style="color:var(--navy)">Fees:</b> PKR 1,500 per team · PKR 1,500 per mixed pair · PKR 1,000 per singles player</div>
+          <div><b style="color:var(--navy)">Who:</b> College and university students in Karachi</div>
+          <div><b style="color:var(--navy)">Categories:</b> Men's/Boys' Team · Women's/Girls' Team · Men's/Boys' Singles · Women's/Girls' Singles · Mixed Doubles</div>
+          <div><b style="color:var(--navy)">Format:</b> Straight knockout, best of three games per match, official PTTF and ITTF rules</div>
+          <div><b style="color:var(--navy)">Equipment:</b> APEX provides tables, rackets and balls — you may bring your own racket</div>
         </div>
-        <a class="btn btn-primary" href="competitions.php#register" style="margin-top:18px;align-self:flex-start">Register for the University League</a>
+        <a class="btn btn-primary" href="competitions.php#register" style="margin-top:18px;align-self:flex-start">Register for the League</a>
       </article>
       <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">All Karachi College Table Tennis League</h3>
-        <p class="text-slate" style="margin:0 0 14px">For intermediate and A Level colleges in Karachi. The city's first dedicated college table tennis league.</p>
+        <h3 style="font-size:22px;margin:0 0 8px">Event day snapshot</h3>
+        <p class="text-slate" style="margin:0 0 14px">One venue, one day. Check in before 12 PM, play through the afternoon, and lift a trophy at the award ceremony.</p>
         <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Who:</b> Enrolled Intermediate (FA, FSc, ICS, I.Com) and A Level students</div>
-          <div><b style="color:var(--navy)">Categories:</b> Boys' Team · Girls' Team · Boys' Singles · Girls' Singles · Mixed Doubles</div>
-          <div><b style="color:var(--navy)">Dates:</b> Fri 4 – Sun 6 and Fri 11 – Sun 13 December 2026</div>
-          <div><b style="color:var(--navy)">Fees:</b> PKR 1,500 per team · PKR 1,500 per mixed pair · PKR 1,000 per singles player</div>
+          <div><b style="color:var(--navy)">Date:</b> Sunday 20 December 2026</div>
+          <div><b style="color:var(--navy)">Time:</b> 12 PM – 5 PM (check-in before 12 PM)</div>
+          <div><b style="color:var(--navy)">Venue:</b> Al-Kawthar University, Street 9, Block 7, Main University Road, Gulshan-e-Iqbal, Karachi</div>
+          <div><b style="color:var(--navy)">Entry:</b> FREE for students referred by their institute (regular fees Rs 500 singles / Rs 1,000 team &amp; doubles are waived)</div>
         </div>
-        <a class="btn btn-primary" href="competitions.php#register" style="margin-top:18px;align-self:flex-start">Register for the College League</a>
+        <a class="btn btn-primary" href="competitions.php" style="margin-top:18px;align-self:flex-start">See Full Details</a>
       </article>
     </div>
   </div>
@@ -205,10 +191,9 @@ include __DIR__ . '/includes/header.php';
         <h2 class="disp">Welcome to the All Karachi Table Tennis League 2026</h2>
       </div>
       <div class="ceo-card-body">
-        <p>Dear players, students, educators and table tennis fans,</p>
-        <p>I'm proud to welcome you to the inaugural season of the All Karachi Table Tennis League, a competition we hope becomes a lasting tradition for this city.</p>
-        <p>Karachi's universities and colleges are full of talented players who rarely get a real stage. We created this league to give them one: a structured, professionally run competition where students can test themselves against the best in the city, represent their institutions with pride, and compete for one title, All Karachi Champion.</p>
-        <p>Registration is open from 25 November to 1 December 2026. I look forward to seeing you on court.</p>
+        <p>"Karachi's universities and colleges are full of talented players who rarely get a real stage. We created this league to give them one."</p>
+        <p>One day. Five categories. Official rules, neutral umpires and a trophy for the best in each. Whether you have been playing for years or you are stepping up for your institution for the first time, we want to see you on court at Al-Kawthar University on Sunday 20 December.</p>
+        <p>Entry is free this season for students referred by their institute. Pick your categories, team up with your partners, and come ready to compete.</p>
         <p class="ceo-sign">With warm regards,<br><b>Muhammad Shahid</b><br>Chief Executive Officer<br>APEX Events &amp; Competitions</p>
       </div>
     </div>
@@ -220,12 +205,12 @@ include __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="cta-band reveal">
       <div>
-        <p class="eyebrow">REGISTRATION OPENS WEDNESDAY 25 NOVEMBER</p>
-        <h2 class="disp">Get your teams ready.</h2>
-        <p>Registration runs from Wednesday 25 November to Tuesday 1 December 2026. Download the team registration form, pay by QR code and send it back.</p>
+        <p class="eyebrow">ONE DAY · FIVE CATEGORIES · ONE TITLE</p>
+        <h2 class="disp">Get your racket ready.</h2>
+        <p>Register on WhatsApp at 0320 2051914 or 0325 2804916, or online at apexcompetitions.org/table-tennis-league. Ask your sports department to confirm your referral and your place is set.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="competitions.php#register">Register Your Team</a>
+        <a class="btn btn-primary" href="competitions.php#register">Register Now</a>
         <a class="btn btn-outline-ivory" href="competitions.php">See full details</a>
       </div>
     </div>
