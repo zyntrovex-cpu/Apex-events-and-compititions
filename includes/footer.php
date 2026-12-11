@@ -1,5 +1,10 @@
 <?php
-$socials = social_links_all();
+$socials       = social_links_all();
+$footerCompany = nav_items('footer_company');
+$footerServices= nav_items('footer_services');
+$footerFor     = nav_items('footer_for');
+$footerCard    = nav_items('footer_card');
+$hasManualCols = $footerCompany || $footerServices || $footerFor || $footerCard;
 ?>
 </main>
 
@@ -19,7 +24,7 @@ $socials = social_links_all();
         </a>
       </div>
 
-      <nav class="footer-nav-min" aria-label="Footer">
+      <nav class="footer-nav-min" aria-label="Footer primary">
         <a href="index.php">Home</a>
         <a href="competitions.php">Competition</a>
         <a href="about.php">About</a>
@@ -31,6 +36,54 @@ $socials = social_links_all();
         <?php if (setting('contact_email')): ?><a href="mailto:<?= e(setting('contact_email')) ?>"><?= e(setting('contact_email')) ?></a><?php endif; ?>
       </div>
     </div>
+
+    <?php if ($hasManualCols): ?>
+    <div class="footer-explore" aria-label="Explore the APEX site">
+      <?php if ($footerCompany): ?>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <?php foreach ($footerCompany as $it): ?>
+            <li><a href="<?= e($it['url']) ?>"><?= e($it['label']) ?></a></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
+      <?php if ($footerServices): ?>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <?php foreach ($footerServices as $it): ?>
+            <li><a href="<?= e($it['url']) ?>"><?= e($it['label']) ?></a></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
+      <?php if ($footerFor): ?>
+      <div class="footer-col">
+        <h4>For</h4>
+        <ul>
+          <?php foreach ($footerFor as $it): ?>
+            <li><a href="<?= e($it['url']) ?>"><?= e($it['label']) ?></a></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
+      <?php if ($footerCard): ?>
+      <div class="footer-col">
+        <h4>APEX Card</h4>
+        <ul>
+          <?php foreach ($footerCard as $it): ?>
+            <li><a href="<?= e($it['url']) ?>"><?= e($it['label']) ?></a></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+    </div>
+    <?php endif; ?>
 
     <?php if ($socials): ?>
     <div class="footer-social-min">
