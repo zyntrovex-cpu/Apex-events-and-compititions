@@ -21,15 +21,23 @@ if (!function_exists('site_mode')) {
 
 if (!function_exists('allowed_minimal_pages')) {
     function allowed_minimal_pages(): array {
-        // Only the four core public pages are served in minimal mode.
-        // The old register-university.php / register-college.php pages are
-        // no longer in this list because the new registration process is
-        // a downloadable PDF form on the Competition page.
+        // Pages served in minimal mode. The original four stay, plus the
+        // five newer pages added when the APEX Company Profile content
+        // was integrated. The old register-university.php / register-
+        // college.php pages remain frozen (PDF-download flow replaces
+        // the online form).
         return [
+            // Original four — unchanged
             'index.php',
             'competitions.php',
             'about.php',
             'contact.php',
+            // Added with the APEX Company Profile content
+            'services.php',
+            'event-management.php',
+            'leagues.php',
+            'community-card.php',
+            'partner.php',
         ];
     }
 }

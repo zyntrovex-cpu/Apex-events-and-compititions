@@ -7,9 +7,10 @@
 --   2. Click the database name "u599227834_apex_db"
 --   3. Import tab → choose this file → Go
 --
--- This build ships the site in MINIMAL mode (All Karachi Table Tennis
--- League, four-item nav: Home / Competition / About / Contact).
--- Set site_mode='full' in Site Settings to restore every other page.
+-- This build ships the site with the APEX Company Profile 2026
+-- content: 4 original pages (Home / Competition / About / Contact)
+-- plus 5 new pages (Services / Event Management / Events / Community
+-- Card / Partner).
 --
 -- Default admin login:
 --   URL:      https://apexcompetitions.org/admin/
@@ -743,3 +744,12 @@ INSERT INTO `pages` (`slug`,`title`,`meta_title`,`meta_description`,`is_publishe
 ('partners','Partners','Our Partners | APEX Events & Competitions','APEX partner institutions, sponsors, APEX Card discount partners, media, venue and production partners.',1),
 ('sponsorship','Sponsorship','Sponsor APEX Championships | Sponsorship Opportunities','Sponsor APEX championships, cups and leagues — title, gold, silver and category sponsorship tiers for schools, colleges and universities.',1),
 ('links','Quick Links','APEX Links | All APEX Pages','Quick access to every APEX page — Calendar, Past Events, Partners, Sponsorship, APEX Card, Request a Proposal.',1);
+
+-- Nav items added with APEX Company Profile 2026 content integration (new pages)
+INSERT INTO `navigation_items` (`label`,`url`,`location`,`sort_order`,`is_active`,`is_cta`) VALUES
+('Services','services.php','header',5,1,0),
+('Event Management','event-management.php','header',6,1,0),
+('Events','leagues.php','header',7,1,0),
+('Community Card','community-card.php','header',8,1,0),
+('Partner','partner.php','header',9,1,0);
+UPDATE `navigation_items` SET `sort_order` = 10 WHERE `location`='header' AND `label`='Contact' AND `sort_order` < 10;
