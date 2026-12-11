@@ -1,110 +1,64 @@
 <?php
 require_once __DIR__ . '/config/app.php';
 
-$pageTitle = 'About APEX | Building Pakistan\'s Sports Culture';
-$pageDescription = 'APEX Events & Competitions is a Karachi-based organiser of sports leagues, academic competitions and student development programmes, founded in 2026.';
-$pageSlug = 'about';
+$pageTitle = 'About · APEX Events & Competitions';
+$pageDescription = 'APEX Events & Competitions launches the All Karachi University and College Table Tennis Leagues, the city\'s first dedicated table tennis leagues for university and college students.';
 
 include __DIR__ . '/includes/header.php';
 ?>
 
 <section class="hero">
   <div class="hero-inner reveal">
-    <p class="eyebrow">ABOUT APEX</p>
-    <h1 class="disp">Building Pakistan's sports culture, one competition at a time.</h1>
-    <p class="lead">APEX Events &amp; Competitions is a Karachi-based organiser of sports leagues, academic competitions and student development programmes — founded in 2026.</p>
+    <p class="eyebrow">ABOUT</p>
+    <h1 class="disp">APEX Launches the All Karachi University &amp; College Table Tennis Leagues</h1>
+    <p class="hero-dates"><b>4–6 &amp; 11–13 December 2026</b> · Finals Day Sunday 13 December</p>
+    <p class="lead">APEX Events &amp; Competitions has announced the inaugural All Karachi University Table Tennis League and All Karachi College Table Tennis League, the city's first dedicated table tennis leagues for university and college students.</p>
   </div>
 </section>
 
-<!-- Who we are -->
 <section class="section">
   <div class="container reveal" style="max-width:860px">
-    <p class="eyebrow dark">WHO WE ARE</p>
-    <h2 class="disp">A Karachi-based organiser with a national ambition.</h2>
-    <p class="lead">APEX Events &amp; Competitions is a Karachi-based organiser of sports leagues, academic competitions and student development programmes. We exist to grow the sports culture of Pakistan by giving students and corporate professionals a professional stage to play, compete and shine.</p>
-    <p class="lead">We run our own citywide leagues and manage events from start to finish for institutions and companies. Every APEX event has published fixtures, qualified officials, live results, certificates for every participant and trophies for the winners.</p>
+    <p class="eyebrow dark">THE LEAGUES</p>
+    <h2 class="disp">Creating Experiences. Managing Competitions. Celebrating Excellence.</h2>
+
+    <p class="lead">The leagues run on 4–6 and 11–13 December 2026, with matches from Friday to Sunday over two weekends. Each of the six match days is hosted by a different leading Karachi university, with free entry for spectators.</p>
+
+    <p class="lead">Each league has five categories: men's (boys') team, women's (girls') team, men's (boys') singles, women's (girls') singles and mixed doubles. In a straight knockout format, every category narrows from 16 to 8, 4 and 2, until one All Karachi Champion is crowned on Finals Day, Sunday 13 December.</p>
+
+    <p class="lead">Registration opens on Wednesday 25 November and closes on Tuesday 1 December 2026. Entry fees are PKR 1,500 per team, PKR 1,500 per mixed doubles pair and PKR 1,000 per singles player. Champions will receive trophies, medals and prize money, and every player receives an official certificate.</p>
+
+    <p class="lead">Sports departments can register at <a href="competitions.php#register"><?= e(setting('site_url','https://apexcompetitions.org')) ?>/competitions.php</a>. For queries and sponsorship enquiries, WhatsApp 0320 2051914 or 0325 2804916, or follow our WhatsApp channel.</p>
   </div>
 </section>
 
-<!-- Mission + Vision -->
 <section class="section section-panel" style="background:#fff">
-  <div class="container">
-    <div class="grid grid-2 reveal">
-      <article class="card" style="padding:28px">
-        <p class="eyebrow dark" style="margin-bottom:6px">OUR MISSION</p>
-        <h3 style="font-size:22px;margin:0 0 10px">Make healthy competition part of everyday life.</h3>
-        <p class="text-slate" style="margin:0">To make healthy competition part of everyday life in Pakistan, through well-run sports and academic events that are open to all.</p>
-      </article>
-      <article class="card" style="padding:28px">
-        <p class="eyebrow dark" style="margin-bottom:6px">OUR VISION</p>
-        <h3 style="font-size:22px;margin:0 0 10px">A Pakistan where every talent gets a stage.</h3>
-        <p class="text-slate" style="margin:0">A Pakistan where every student and professional can discover their talent, stay active and compete with pride.</p>
-      </article>
-    </div>
-  </div>
-</section>
+  <div class="container reveal" style="max-width:920px">
+    <div class="ceo-card" style="box-shadow:var(--shadow-lg)">
+      <div class="ceo-card-head">
+        <p class="eyebrow">A MESSAGE FROM OUR CEO</p>
+        <h2 class="disp">Welcome to the All Karachi Table Tennis League 2026</h2>
+      </div>
+      <div class="ceo-card-body">
+        <p>Dear players, students, educators and table tennis fans,</p>
 
-<!-- Our values -->
-<section class="section">
-  <div class="container">
-    <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">OUR VALUES</p>
-      <h2 class="disp">Play healthy. Compete fair. Grow together.</h2>
-    </div>
-    <div class="grid grid-2 reveal">
-      <div class="feature">
-        <h3>Health first</h3>
-        <p>An active body and a sharp mind go together.</p>
-      </div>
-      <div class="feature">
-        <h3>Fair play</h3>
-        <p>Neutral venues, qualified officials and published rules.</p>
-      </div>
-      <div class="feature">
-        <h3>Opportunity for all</h3>
-        <p>Boys', girls' and mixed categories in every league.</p>
-      </div>
-      <div class="feature">
-        <h3>Community</h3>
-        <p>Sport brings campuses, companies and families together.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        <p>I'm proud to welcome you to the inaugural season of the All Karachi Table Tennis League, a competition we hope becomes a lasting tradition for this city.</p>
 
-<!-- At a glance -->
-<section class="section section-panel" style="background:#fff">
-  <div class="container">
-    <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">AT A GLANCE</p>
-      <h2 class="disp">APEX in numbers.</h2>
-    </div>
-    <div class="reveal" style="overflow-x:auto">
-      <table class="tbl" style="min-width:560px">
-        <tbody>
-          <tr><td style="font-weight:700;width:200px">Head office</td><td>Karachi, Pakistan</td></tr>
-          <tr><td style="font-weight:700">Established</td><td>2026</td></tr>
-          <tr><td style="font-weight:700">Registration</td><td><span style="background:#FFF2C5;padding:2px 8px;border-radius:4px;color:var(--dgold)">[SECP / NTN number]</span></td></tr>
-          <tr><td style="font-weight:700">Clients</td><td>Schools, colleges, universities, institutions, corporations</td></tr>
-          <tr><td style="font-weight:700">Flagship leagues</td><td>Indoor Cricket · Indoor Futsal · Table Tennis · Padel</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
+        <p>Karachi's universities and colleges are full of talented players who rarely get a real stage. We created this league to give them one: a structured, professionally run competition where students can test themselves against the best in the city, represent their institutions with pride, and compete for one title, All Karachi Champion.</p>
 
-<!-- Our standards -->
-<section class="section">
-  <div class="container reveal" style="max-width:860px">
-    <p class="eyebrow dark">OUR STANDARDS</p>
-    <h2 class="disp">What you can expect from every APEX event.</h2>
-    <ul style="list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;font-size:15px;color:var(--slate)">
-      <li>• Published rules and fixtures before the first match</li>
-      <li>• Qualified, neutral officials and judges</li>
-      <li>• Female staff for girls' events</li>
-      <li>• First aid and an APEX coordinator at each venue</li>
-      <li>• A certificate for every participant</li>
-    </ul>
+        <p><b style="color:var(--navy)">What the league offers</b><br>
+        This season includes two leagues, a University League and a College League, across ten categories: Men's/Boys' and Women's/Girls' Team and Singles, plus Mixed Doubles. Matches will be played on 4–6 and 11–13 December 2026 at six university campuses across Karachi, in a straight knockout format leading to Finals Day on Sunday 13 December.</p>
+
+        <p><b style="color:var(--navy)">Our commitment to you</b><br>
+        We've built this league on three principles: fairness, quality and access. Every match is played under the official laws of the Pakistan Table Tennis Federation and the International Table Tennis Federation. APEX provides the rackets, balls and neutral umpires for every match, so every player competes on equal terms. Entry for spectators is free, because a great competition deserves a great crowd.</p>
+
+        <p><b style="color:var(--navy)">An invitation</b><br>
+        To every team, pair and player thinking of taking part: register, prepare, and come ready to compete. Play hard, play fair, and enjoy every moment at the table. To families, classmates and fans: come along and cheer them on.</p>
+
+        <p>Registration is open from 25 November to 1 December 2026. I look forward to seeing you on court.</p>
+
+        <p class="ceo-sign">With warm regards,<br><b>Muhammad Shahid</b><br>Chief Executive Officer<br>APEX Events &amp; Competitions</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -112,12 +66,12 @@ include __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="cta-band reveal">
       <div>
-        <h2 class="disp">Work with APEX.</h2>
-        <p>Bring a league or competition to your institution, or partner with us on a season.</p>
+        <h2 class="disp">NEW: All Karachi Table Tennis Leagues</h2>
+        <p>University &amp; College · Register by 1 Dec · 4–6 &amp; 11–13 Dec</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="contact.php">Talk to Our Team</a>
-        <a class="btn btn-outline-ivory" href="partner.php">Partner With Us</a>
+        <a class="btn btn-primary" href="competitions.php">League Details</a>
+        <a class="btn btn-outline-ivory" href="contact.php">Contact APEX</a>
       </div>
     </div>
   </div>

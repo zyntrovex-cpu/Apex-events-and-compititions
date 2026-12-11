@@ -14,7 +14,7 @@ include __DIR__ . '/includes/header.php';
     <h1 class="disp">Four flagship leagues.</h1>
     <p class="lead">Indoor Cricket · Indoor Futsal · Table Tennis · Padel — citywide leagues built for Karachi's students, with published fixtures, qualified officials and trophies for the winners.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary btn-lg" href="table-tennis-league.php#register">Register Your Team</a>
+      <a class="btn btn-primary btn-lg" href="competitions.php#register">Register Your Team</a>
       <a class="btn btn-outline-ivory btn-lg" href="competitions.php">See the Upcoming League</a>
     </div>
   </div>
@@ -30,15 +30,15 @@ include __DIR__ . '/includes/header.php';
     <div class="reveal">
       <article class="card" style="padding:28px">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;font-size:14.5px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Date:</b><br>19 December 2026</div>
+          <div><b style="color:var(--navy)">Date:</b><br>Sunday 20 December 2026</div>
           <div><b style="color:var(--navy)">Who:</b><br>University and college players</div>
           <div><b style="color:var(--navy)">Categories:</b><br>10 (Team · Singles · Mixed Doubles)</div>
           <div><b style="color:var(--navy)">Spectators:</b><br>Free entry</div>
           <div><b style="color:var(--navy)">Venue:</b><br>Al-Kawthar University, Gulshan-e-Iqbal</div>
         </div>
         <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
-          <a class="btn btn-primary" href="table-tennis-league.php#register">Register Your Team</a>
-          <a class="btn btn-ghost" href="table-tennis-league.php">View League Details</a>
+          <a class="btn btn-primary" href="competitions.php#register">Register Your Team</a>
+          <a class="btn btn-ghost" href="competitions.php">View League Details</a>
         </div>
       </article>
     </div>
@@ -92,7 +92,7 @@ include __DIR__ . '/includes/header.php';
         <thead><tr><th>League</th><th>Status</th></tr></thead>
         <tbody>
           <tr><td><b>Indoor Cricket League</b></td><td>Held January 2026 · next season coming soon</td></tr>
-          <tr><td><b>Table Tennis League</b></td><td>19 December 2026 · <a href="table-tennis-league.php#register">Register now</a></td></tr>
+          <tr><td><b>Table Tennis League</b></td><td>20 December 2026 · <a href="competitions.php#register">Register now</a></td></tr>
           <tr><td><b>Indoor Futsal League</b></td><td>Coming next</td></tr>
           <tr><td><b>Padel League</b></td><td>Coming next</td></tr>
         </tbody>
