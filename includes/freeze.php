@@ -38,6 +38,9 @@ if (!function_exists('allowed_minimal_pages')) {
             'leagues.php',
             'community-card.php',
             'partner.php',
+            // Dedicated TT League detail page (content moved off /competitions
+            // when /competitions became the broader "all competitions" catalog)
+            'table-tennis-league.php',
         ];
     }
 }

@@ -1,40 +1,27 @@
 <?php
 require_once __DIR__ . '/config/app.php';
 
-$pageTitle = 'All Karachi Table Tennis League 2026 | Free Entry | APEX Events & Competitions';
-$pageDescription = "Karachi's college and university table tennis league. Sunday 20 Dec 2026, 12–5 PM at Al-Kawthar University. Free entry. Register now.";
+$pageTitle = 'APEX Events & Competitions | Sports Leagues & Academic Competitions in Karachi';
+$pageDescription = "Karachi's organiser of sports leagues, academic competitions and managed events for schools, colleges, universities and corporations. Play healthy. Compete fair. Grow together.";
 $pageSlug = 'home';
 
 include __DIR__ . '/includes/header.php';
 ?>
 
-<!-- HERO — clean two-column layout: content left, table-tennis illustration right -->
+<!-- HERO -->
 <section class="hero hero-league">
   <div class="hero-league-inner">
     <div class="hero-league-grid">
 
       <div class="hero-league-text reveal">
-        <p class="eyebrow">APEX SPORTS · PRESENTED BY APEX · VENUE PARTNER AL-KAWTHAR UNIVERSITY</p>
-        <h1 class="disp hero-league-title">All Karachi Table Tennis <span class="accent-orange">League 2026</span></h1>
-        <p class="hero-league-sub">Karachi's college and university players, one day of knockout table tennis, one title: <b>Apex All Karachi Champion</b></p>
-        <p class="lead hero-league-lead">Bring your best game. APEX Events &amp; Competitions is bringing Karachi's student players together at Al-Kawthar University for a city-wide knockout league. Five categories, trophies, medals and certificates — and one champion's title. Entry is free, so all you need is your racket and your nerve.</p>
-
-        <ul class="hero-info">
-          <li>
-            <span class="hero-info-label">EVENT DAY</span>
-            <span class="hero-info-value">Sunday 20 December 2026</span>
-            <span class="hero-info-sub">12 PM – 5 PM · Doors open from 11:30</span>
-          </li>
-          <li>
-            <span class="hero-info-label">VENUE · FREE ENTRY</span>
-            <span class="hero-info-value">Al-Kawthar University</span>
-            <span class="hero-info-sub">Gulshan-e-Iqbal, Karachi · Free for referred students</span>
-          </li>
-        </ul>
+        <p class="eyebrow">APEX EVENTS &amp; COMPETITIONS · KARACHI</p>
+        <h1 class="disp hero-league-title">Creating Experiences. <span class="accent-orange">Managing Competitions.</span> Celebrating Excellence.</h1>
+        <p class="hero-league-sub"><b>Play healthy. Compete fair. Grow together.</b></p>
+        <p class="lead hero-league-lead">Sports leagues, academic competitions and fully managed events for schools, colleges, universities and corporations across Karachi.</p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="competitions.php#register">Register Now</a>
-          <a class="btn btn-outline-ivory btn-lg" href="competitions.php">View Categories</a>
+          <a class="btn btn-primary btn-lg" href="table-tennis-league.php#register">Register Your Team</a>
+          <a class="btn btn-outline-ivory btn-lg" href="partner.php">Partner With Us</a>
         </div>
       </div>
 
@@ -60,11 +47,7 @@ include __DIR__ . '/includes/header.php';
               <stop offset="100%" stop-color="#9F977F"/>
             </radialGradient>
           </defs>
-
-          <!-- Soft stage glow behind -->
           <circle cx="220" cy="240" r="200" fill="url(#glow)"/>
-
-          <!-- Isometric table (viewed slightly from above) -->
           <g>
             <polygon points="90,230 350,230 400,290 40,290" fill="url(#tableTop)" stroke="#5AA1FF" stroke-width="1.5"/>
             <line x1="220" y1="230" x2="220" y2="290" stroke="#9CC7FF" stroke-width="1.5" opacity=".6"/>
@@ -81,24 +64,14 @@ include __DIR__ . '/includes/header.php';
               <line x1="91" y1="212" x2="349" y2="212"/>
               <line x1="91" y1="222" x2="349" y2="222"/>
               <line x1="105" y1="194" x2="105" y2="232"/>
-              <line x1="125" y1="194" x2="125" y2="232"/>
-              <line x1="145" y1="194" x2="145" y2="232"/>
               <line x1="165" y1="194" x2="165" y2="232"/>
-              <line x1="185" y1="194" x2="185" y2="232"/>
-              <line x1="205" y1="194" x2="205" y2="232"/>
               <line x1="225" y1="194" x2="225" y2="232"/>
-              <line x1="245" y1="194" x2="245" y2="232"/>
-              <line x1="265" y1="194" x2="265" y2="232"/>
               <line x1="285" y1="194" x2="285" y2="232"/>
-              <line x1="305" y1="194" x2="305" y2="232"/>
               <line x1="325" y1="194" x2="325" y2="232"/>
             </g>
             <rect x="85" y="190" width="270" height="6" fill="#FFFFFF" opacity=".9"/>
           </g>
-
-          <g opacity=".4">
-            <path d="M 110 230 Q 170 60 290 140" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="4 5"/>
-          </g>
+          <g opacity=".4"><path d="M 110 230 Q 170 60 290 140" fill="none" stroke="#F5C542" stroke-width="2" stroke-dasharray="4 5"/></g>
           <ellipse cx="300" cy="250" rx="18" ry="3" fill="#0A1422" opacity=".55"/>
           <circle cx="290" cy="140" r="18" fill="url(#ballGrad)"/>
           <circle cx="290" cy="140" r="18" fill="none" stroke="#FFFFFF" stroke-width=".8" opacity=".5"/>
@@ -113,106 +86,128 @@ include __DIR__ . '/includes/header.php';
 <!-- Tagline strip -->
 <section style="background:var(--panel);color:var(--ivory);padding:18px 0">
   <div class="container text-center" style="letter-spacing:.14em;font-family:Archivo,sans-serif;font-stretch:108%;font-weight:600;font-size:13px">
-    CREATING EXPERIENCES · MANAGING COMPETITIONS · CELEBRATING EXCELLENCE
+    PLAY HEALTHY · COMPETE FAIR · GROW TOGETHER
   </div>
 </section>
 
-<!-- At a glance -->
+<!-- Intro -->
 <section class="section">
   <div class="container reveal" style="max-width:860px">
-    <p class="eyebrow dark">AT A GLANCE</p>
-    <h2 class="disp">One city, one day, one champion per category.</h2>
-    <p class="lead">The All Karachi Table Tennis League is Karachi's first city-wide table tennis league for college and university students. A single day of straight knockout matches across five categories, played to official PTTF and ITTF rules with neutral umpires, ending in an award ceremony where one player or team in each category is crowned Apex All Karachi Champion.</p>
+    <p class="eyebrow dark">INTRO</p>
+    <h2 class="disp">Karachi's home for leagues, competitions and managed events.</h2>
+    <p class="lead">APEX Events &amp; Competitions is a Karachi-based organiser founded in 2026 to grow Pakistan's sports culture. We give students and corporate professionals a professional stage to play, compete and shine, with published fixtures, qualified officials, live results, certificates for every participant and trophies for the winners.</p>
   </div>
+</section>
 
-  <div class="container">
-    <div class="grid grid-4 reveal" style="margin-top:24px">
-      <div class="feature">
-        <h3>Sunday 20 Dec 2026</h3>
-        <p>12 PM – 5 PM. One-day city-wide league at Al-Kawthar University.</p>
-      </div>
-      <div class="feature">
-        <h3>5 categories</h3>
-        <p>Men's &amp; women's Team and Singles, plus Mixed Doubles.</p>
-      </div>
-      <div class="feature">
-        <h3>Straight knockout</h3>
-        <p>Win and advance, lose and you're out — best of three games per match.</p>
-      </div>
-      <div class="feature">
-        <h3>Free entry</h3>
-        <p>Regular fees waived this season for institute-referred students.</p>
-      </div>
+<!-- Flagship leagues -->
+<section class="section" style="padding-top:0">
+  <div class="container reveal" style="max-width:860px">
+    <p class="eyebrow dark">OUR FLAGSHIP LEAGUES</p>
+    <h2 class="disp">Four flagship leagues.</h2>
+    <p class="lead">Indoor Cricket League · Indoor Futsal League · Table Tennis League · Padel League</p>
+    <div class="hero-actions" style="margin-top:12px">
+      <a class="btn btn-navy" href="leagues.php">See All Leagues</a>
     </div>
   </div>
 </section>
 
-<!-- Two-card section: About the league + Event day -->
+<!-- Upcoming highlight -->
 <section class="section section-panel" style="background:#fff">
   <div class="container">
     <div class="reveal" style="max-width:720px;margin-bottom:28px">
-      <p class="eyebrow dark">THE LEAGUE</p>
-      <h2 class="disp">Karachi's first city-wide student table tennis league.</h2>
-      <p class="lead">Organised by APEX Events &amp; Competitions and hosted by venue partner Al-Kawthar University — a day built to give talented campus players a real stage.</p>
+      <p class="eyebrow dark">UPCOMING HIGHLIGHT</p>
+      <h2 class="disp">All Karachi Table Tennis League 2026</h2>
+      <p class="lead"><b>19 December 2026.</b> A university and college table tennis league with 10 categories. Free entry for spectators.</p>
     </div>
-    <div class="grid grid-2 reveal">
+    <div class="reveal">
       <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">Who can take part</h3>
-        <p class="text-slate" style="margin:0 0 14px">Open to students currently enrolled at a college or university in Karachi. Enter one category or several, as long as your matches don't clash.</p>
-        <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Who:</b> College and university students in Karachi</div>
-          <div><b style="color:var(--navy)">Categories:</b> Men's/Boys' Team · Women's/Girls' Team · Men's/Boys' Singles · Women's/Girls' Singles · Mixed Doubles</div>
-          <div><b style="color:var(--navy)">Format:</b> Straight knockout, best of three games per match, official PTTF and ITTF rules</div>
-          <div><b style="color:var(--navy)">Equipment:</b> APEX provides tables, rackets and balls — you may bring your own racket</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;font-size:14.5px;color:var(--slate)">
+          <div><b style="color:var(--navy)">Date:</b><br>Sunday 19 December 2026</div>
+          <div><b style="color:var(--navy)">Who:</b><br>University and college players</div>
+          <div><b style="color:var(--navy)">Categories:</b><br>10 (Team · Singles · Mixed Doubles)</div>
+          <div><b style="color:var(--navy)">Spectators:</b><br>Free entry</div>
+          <div><b style="color:var(--navy)">Venue:</b><br>Al-Kawthar University, Gulshan-e-Iqbal</div>
         </div>
-        <a class="btn btn-primary" href="competitions.php#register" style="margin-top:18px;align-self:flex-start">Register for the League</a>
-      </article>
-      <article class="card" style="padding:28px">
-        <h3 style="font-size:22px;margin:0 0 8px">Event day snapshot</h3>
-        <p class="text-slate" style="margin:0 0 14px">One venue, one day. Check in before 12 PM, play through the afternoon, and lift a trophy at the award ceremony.</p>
-        <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
-          <div><b style="color:var(--navy)">Date:</b> Sunday 20 December 2026</div>
-          <div><b style="color:var(--navy)">Time:</b> 12 PM – 5 PM (check-in before 12 PM)</div>
-          <div><b style="color:var(--navy)">Venue:</b> Al-Kawthar University, Street 9, Block 7, Main University Road, Gulshan-e-Iqbal, Karachi</div>
-          <div><b style="color:var(--navy)">Entry:</b> FREE for students referred by their institute (regular fees Rs 500 singles / Rs 1,000 team &amp; doubles are waived)</div>
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="table-tennis-league.php#register">Register Now</a>
+          <a class="btn btn-ghost" href="table-tennis-league.php">League Details</a>
         </div>
-        <a class="btn btn-primary" href="competitions.php" style="margin-top:18px;align-self:flex-start">See Full Details</a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- CEO Message -->
-<section class="section">
-  <div class="container reveal" style="max-width:920px">
-    <div class="ceo-card">
-      <div class="ceo-card-head">
-        <p class="eyebrow">A MESSAGE FROM OUR CEO</p>
-        <h2 class="disp">Welcome to the All Karachi Table Tennis League 2026</h2>
-      </div>
-      <div class="ceo-card-body">
-        <p>"Karachi's universities and colleges are full of talented players who rarely get a real stage. We created this league to give them one."</p>
-        <p>One day. Five categories. Official rules, neutral umpires and a trophy for the best in each. Whether you have been playing for years or you are stepping up for your institution for the first time, we want to see you on court at Al-Kawthar University on Sunday 20 December.</p>
-        <p>Entry is free this season for students referred by their institute. Pick your categories, team up with your partners, and come ready to compete.</p>
-        <p class="ceo-sign">With warm regards,<br><b>Muhammad Shahid</b><br>Chief Executive Officer<br>APEX Events &amp; Competitions</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Closing CTA -->
+<!-- What we do (short cards) -->
 <section class="section">
   <div class="container">
-    <div class="cta-band reveal">
+    <div class="reveal" style="max-width:720px;margin-bottom:28px">
+      <p class="eyebrow dark">WHAT WE DO</p>
+      <h2 class="disp">Five ways APEX gets people playing.</h2>
+    </div>
+    <div class="grid grid-3 reveal">
+      <div class="feature">
+        <h3>Sports Leagues</h3>
+        <p>25+ sports for boys, girls and mixed teams.</p>
+      </div>
+      <div class="feature">
+        <h3>Academic Competitions</h3>
+        <p>25+ contests in STEM, quizzes, debate, business and the arts.</p>
+      </div>
+      <div class="feature">
+        <h3>Event Management</h3>
+        <p>Ceremonies, seminars, exhibitions and open houses, start to finish.</p>
+      </div>
+      <div class="feature">
+        <h3>Corporate Events</h3>
+        <p>Inter-company leagues and team-building days.</p>
+      </div>
+      <div class="feature">
+        <h3>Student Resources</h3>
+        <p>Trainers, counselling, guest speakers and career fairs.</p>
+      </div>
+      <div class="feature" style="background:var(--navy);color:var(--ivory);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px">
+        <h3 style="color:var(--ivory);margin:0">See everything →</h3>
+        <a class="btn btn-primary btn-sm" href="services.php">All Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Past event strip -->
+<section class="section section-panel" style="background:#fff">
+  <div class="container reveal" style="max-width:860px">
+    <p class="eyebrow dark">PAST EVENT</p>
+    <h2 class="disp">APEX Cricket League · January 2026</h2>
+    <p class="lead"><b>Kaptan Sports Club, Karachi.</b> Teams from IoBM, Salim Habib University, Usman Institute, SZABIST Gharo, ILMA University and Bahria University.</p>
+    <a class="btn btn-navy" href="leagues.php" style="margin-top:8px">See Past &amp; Upcoming Events</a>
+  </div>
+</section>
+
+<!-- Community Card banner -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal" style="background:linear-gradient(135deg,var(--navy),var(--panel))">
       <div>
-        <p class="eyebrow">ONE DAY · FIVE CATEGORIES · ONE TITLE</p>
-        <h2 class="disp">Get your racket ready.</h2>
-        <p>Register on WhatsApp at 0320 2051914 or 0325 2804916, or online at apexcompetitions.org/table-tennis-league. Ask your sports department to confirm your referral and your place is set.</p>
+        <p class="eyebrow">JOIN THE APEX COMMUNITY</p>
+        <h2 class="disp">Get the APEX Community Card.</h2>
+        <p>Free training, certificates, networking events and discounts at partner institutions and brands.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="competitions.php#register">Register Now</a>
-        <a class="btn btn-outline-ivory" href="competitions.php">See full details</a>
+        <a class="btn btn-primary" href="community-card.php">Get Your Card</a>
+        <a class="btn btn-outline-ivory" href="community-card.php#benefits">See Benefits</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Closing line -->
+<section class="section">
+  <div class="container reveal" style="max-width:860px;text-align:center">
+    <p class="eyebrow dark">LET'S PLAY</p>
+    <h2 class="disp">Bring an APEX league, competition or event to your campus or company.</h2>
+    <div class="hero-actions" style="justify-content:center;margin-top:14px">
+      <a class="btn btn-primary btn-lg" href="https://wa.me/923302051914?text=Hi%20APEX%2C%20I%27d%20like%20to%20bring%20an%20APEX%20event%20to%20my%20institution" target="_blank" rel="noopener">WhatsApp 0330 2051914</a>
+      <a class="btn btn-navy btn-lg" href="contact.php">Talk to APEX</a>
     </div>
   </div>
 </section>
