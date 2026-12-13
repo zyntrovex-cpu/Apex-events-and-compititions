@@ -751,5 +751,6 @@ INSERT INTO `navigation_items` (`label`,`url`,`location`,`sort_order`,`is_active
 ('Event Management','event-management.php','header',6,1,0),
 ('Events','leagues.php','header',7,1,0),
 ('Community Card','community-card.php','header',8,1,0),
-('Partner','partner.php','header',9,1,0);
-UPDATE `navigation_items` SET `sort_order` = 10 WHERE `location`='header' AND `label`='Contact' AND `sort_order` < 10;
+('Downloads','downloads.php','header',9,1,0),
+('Partner','partner.php','header',10,1,0);
+UPDATE `navigation_items` SET `sort_order` = 11 WHERE `location`='header' AND `label`='Contact' AND `sort_order` < 11;
