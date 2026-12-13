@@ -27,7 +27,7 @@ include __DIR__ . '/includes/header.php';
 
     <p class="lead">Registration opens on Wednesday 25 November and closes on Tuesday 1 December 2026. Entry fees are PKR 1,500 per team, PKR 1,500 per mixed doubles pair and PKR 1,000 per singles player. Champions will receive trophies, medals and prize money, and every player receives an official certificate.</p>
 
-    <p class="lead">Sports departments can register at <a href="competitions.php#register"><?= e(setting('site_url','https://apexcompetitions.org')) ?>/competitions.php</a>. For queries and sponsorship enquiries, WhatsApp 0320 2051914 or 0325 2804916, or follow our WhatsApp channel.</p>
+    <p class="lead">Sports departments can register at <a href="competitions.php#register"><?= e(setting('site_url','https://apexcompetitions.org')) ?>/competitions.php</a>. For queries and sponsorship enquiries, WhatsApp 0330 2051914 or 0325 2804916, or follow our WhatsApp channel.</p>
   </div>
 </section>
 

@@ -59,6 +59,35 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
         </tbody>
       </table>
     <?php endif; ?>
+
+    <?php
+      // Payment screenshot (TT League registrations). Prefer the dedicated
+      // column if the migration has been run; otherwise read the path from
+      // the "Payment screenshot: …" token we embed in notes.
+      $screenshot = $row['payment_screenshot'] ?? null;
+      if (!$screenshot && !empty($row['notes']) && preg_match('/Payment screenshot:\s*(\S+)/', $row['notes'], $m)) {
+          $screenshot = $m[1];
+      }
+      if ($screenshot) {
+          $screenshot = ltrim($screenshot, '/');
+          $absPath    = dirname(__DIR__, 2) . '/' . $screenshot;
+          $publicUrl  = '../../' . $screenshot;
+          $ext        = strtolower(pathinfo($screenshot, PATHINFO_EXTENSION));
+    ?>
+      <h3 style="margin-top:22px">Payment screenshot</h3>
+      <?php if (is_file($absPath)): ?>
+        <?php if (in_array($ext, ['jpg','jpeg','png','webp','gif'], true)): ?>
+          <a href="<?= e($publicUrl) ?>" target="_blank" rel="noopener">
+            <img src="<?= e($publicUrl) ?>" alt="Payment screenshot" style="max-width:360px;max-height:360px;border:1.5px solid var(--line);border-radius:10px;padding:4px;background:#fff">
+          </a>
+        <?php else: ?>
+          <a class="btn btn-ghost" href="<?= e($publicUrl) ?>" target="_blank" rel="noopener">Open uploaded file (<?= e(strtoupper($ext)) ?>)</a>
+        <?php endif; ?>
+        <p style="font-size:12.5px;color:var(--slate);margin:8px 0 0"><code><?= e($screenshot) ?></code></p>
+      <?php else: ?>
+        <p class="text-slate" style="margin:0">File not found on disk: <code><?= e($screenshot) ?></code></p>
+      <?php endif; ?>
+    <?php } ?>
   </div>
 
   <div class="admin-card">

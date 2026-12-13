@@ -54,7 +54,7 @@ include __DIR__ . '/includes/header.php';
         <p class="text-slate" style="margin:0 0 14px">APEX Events &amp; Competitions designs, runs and judges competitions across Karachi — creating experiences, managing competitions, celebrating excellence.</p>
         <div style="display:grid;gap:6px;font-size:14px;color:var(--slate)">
           <div><b style="color:var(--navy)">Lead:</b> Muhammad Shahid, CEO</div>
-          <div><b style="color:var(--navy)">WhatsApp:</b> 0320 2051914 · 0325 2804916</div>
+          <div><b style="color:var(--navy)">WhatsApp:</b> 0330 2051914 · 0325 2804916</div>
           <div><b style="color:var(--navy)">Website:</b> apexcompetitions.org/table-tennis-league</div>
         </div>
       </article>
@@ -245,17 +245,16 @@ include __DIR__ . '/includes/header.php';
       <div class="register-card">
         <h3>How to register</h3>
         <ol>
-          <li>Fill in the registration form at <a href="mailto:<?= e(setting('contact_email')) ?>">apexcompetitions.org/table-tennis-league</a>, or download the printable PDF form.</li>
-          <li>Choose your category or categories, and add partner or team member names where needed.</li>
-          <li>Ask your college or university sports department to confirm your referral — their signature and stamp on the form waives the fee.</li>
+          <li>Open the online registration form and choose your category.</li>
+          <li>Enter your institute, player name(s) and student ID / registration number(s).</li>
+          <li>Pay the fee (Rs 500 singles · Rs 1,000 team / mixed doubles) by JazzCash to <b>Wajeeha Siddique</b> and upload the screenshot — or tick the partner-institute free entry.</li>
           <li>Receive your confirmation and fixtures on WhatsApp before event day.</li>
         </ol>
-        <p class="text-slate" style="margin:0 0 14px;font-size:13.5px"><b>Questions about registration:</b> WhatsApp 0320 2051914 or 0325 2804916.</p>
-        <?php if ($regFormExists): ?>
-          <a class="btn btn-primary btn-lg" href="<?= e($regFormPath) ?>" download>Download Registration Form (PDF)</a>
-        <?php else: ?>
-          <a class="btn btn-primary btn-lg" href="https://wa.me/923202051914?text=I%20want%20to%20register%20for%20the%20All%20Karachi%20Table%20Tennis%20League%202026" target="_blank" rel="noopener">Register on WhatsApp</a>
-          <p style="margin:10px 0 0;font-size:12.5px;color:var(--slate)"><i>Admin: upload the PDF to <code>uploads/forms/apex-tt-league-registration-form.pdf</code> to show a direct download button here.</i></p>
+        <p class="text-slate" style="margin:0 0 14px;font-size:13.5px"><b>Questions about registration:</b> WhatsApp <a href="https://wa.me/923302051914">0330 2051914</a> or <a href="https://wa.me/923323872881">0332 3872881-82</a>.</p>
+        <a class="btn btn-primary btn-lg" href="register-tt-league.php">Open Registration Form</a>
+        <a class="btn btn-ghost" style="margin-left:8px" href="https://wa.me/923302051914?text=I%20want%20to%20register%20for%20the%20All%20Karachi%20Table%20Tennis%20League%202026" target="_blank" rel="noopener">Open Chat in WhatsApp</a>
+        <?php if (!empty($regFormExists)): ?>
+          <p style="margin:10px 0 0;font-size:12.5px;color:var(--slate)">Prefer the printable form? <a href="<?= e($regFormPath) ?>" download>Download PDF</a>.</p>
         <?php endif; ?>
       </div>
 
@@ -263,12 +262,12 @@ include __DIR__ . '/includes/header.php';
         <h3 style="color:var(--ivory)">Before you submit</h3>
         <ul style="list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:8px;color:var(--mist);font-size:14.5px;line-height:1.55">
           <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> One form per entry (team, singles player or mixed doubles pair)</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Student ID card picture for every player</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Institution stamp and teacher-in-charge's signature</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> B-Form or CNIC (college players)</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Full name in CAPITALS and your student ID or registration number</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> WhatsApp number — fixtures and confirmation are sent on it</li>
+          <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> JazzCash payment screenshot (Rs 500 singles · Rs 1,000 team / mixed doubles)</li>
           <li style="display:flex;gap:10px"><span style="color:var(--yellow-accent)">✓</span> Matching kit colours agreed with your partner/team</li>
         </ul>
-        <p style="color:var(--mist);font-size:13.5px;margin:0"><b style="color:var(--yellow-accent)">Contact:</b><br>WhatsApp 0320 2051914 or 0325 2804916<br>apexcompetitions.org/table-tennis-league</p>
+        <p style="color:var(--mist);font-size:13.5px;margin:0"><b style="color:var(--yellow-accent)">Contact:</b><br>WhatsApp 0330 2051914 or 0332 3872881-82<br>apexcompetitions.org/table-tennis-league</p>
       </div>
     </div>
   </div>
@@ -329,7 +328,7 @@ include __DIR__ . '/includes/header.php';
       <div>
         <p class="eyebrow">SPONSORSHIP</p>
         <h2 class="disp">Sponsor the All Karachi Table Tennis League</h2>
-        <p>Put your brand in front of Karachi's students on the poster, at the venue, on stage at the award ceremony and across our online coverage. Packages start at <b>PKR 15,000</b>. Contact us on WhatsApp 0320 2051914 or 0325 2804916 for the sponsorship proposal.</p>
+        <p>Put your brand in front of Karachi's students on the poster, at the venue, on stage at the award ceremony and across our online coverage. Packages start at <b>PKR 15,000</b>. Contact us on WhatsApp 0330 2051914 or 0325 2804916 for the sponsorship proposal.</p>
       </div>
       <a class="btn btn-primary" href="contact.php?subject=Sponsorship">Enquire About Sponsorship</a>
     </div>
@@ -381,7 +380,7 @@ include __DIR__ . '/includes/header.php';
   <div class="container reveal" style="max-width:860px;text-align:center">
     <p class="eyebrow dark">REGISTER FOR THE LEAGUE</p>
     <h2 class="disp">One day. Five categories. One champion each.</h2>
-    <p class="lead">Submit your entry as early as possible — places are limited. WhatsApp us on <a href="https://wa.me/923202051914">0320 2051914</a> or <a href="https://wa.me/923252804916">0325 2804916</a>, or register at <a href="<?= e(setting('site_url','https://apexcompetitions.org')) ?>">apexcompetitions.org/table-tennis-league</a>.</p>
+    <p class="lead">Submit your entry as early as possible — places are limited. WhatsApp us on <a href="https://wa.me/923302051914">0330 2051914</a> or <a href="https://wa.me/923252804916">0325 2804916</a>, or register at <a href="<?= e(setting('site_url','https://apexcompetitions.org')) ?>">apexcompetitions.org/table-tennis-league</a>.</p>
     <div class="hero-actions" style="justify-content:center">
       <a class="btn btn-primary btn-lg" href="#register">Register Now</a>
       <a class="btn btn-navy btn-lg" href="contact.php">Talk to APEX</a>

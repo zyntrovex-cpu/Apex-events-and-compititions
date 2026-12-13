@@ -7,7 +7,7 @@
 
 -- Contact numbers from the new league poster
 UPDATE `site_settings`
-  SET `setting_value` = '0320 2051914'
+  SET `setting_value` = '0330 2051914'
   WHERE `setting_key` = 'contact_phone'
     AND (`setting_value` IS NULL OR `setting_value` = '' OR `setting_value` LIKE '%XXXXXX%' OR `setting_value` LIKE '%XXXXXXX%' OR `setting_value` = '+92 XXX XXXXXXX');
 

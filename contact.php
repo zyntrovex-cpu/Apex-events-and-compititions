@@ -11,8 +11,8 @@ include __DIR__ . '/includes/header.php';
 $errors = errors_get();
 $ok = flash_get('contact_ok');
 
-// Hard-coded contact numbers from the PDF banner (0320 2051914 / 0325 2804916)
-$phone1 = '0320 2051914';
+// Hard-coded contact numbers from the PDF banner (0330 2051914 / 0325 2804916)
+$phone1 = '0330 2051914';
 $phone2 = '0325 2804916';
 ?>
 
@@ -89,7 +89,7 @@ $phone2 = '0325 2804916';
         <ul style="list-style:none;padding:0;margin:14px 0 0;display:grid;gap:14px;color:var(--mist);font-size:14.5px;line-height:1.6">
           <li>
             <b style="color:var(--ivory);display:block;margin-bottom:4px">WhatsApp &amp; Phone</b>
-            <a href="https://wa.me/923202051914" target="_blank" rel="noopener" style="color:var(--orange);display:block"><?= e($phone1) ?></a>
+            <a href="https://wa.me/923302051914" target="_blank" rel="noopener" style="color:var(--orange);display:block"><?= e($phone1) ?></a>
             <a href="https://wa.me/923252804916" target="_blank" rel="noopener" style="color:var(--orange);display:block;margin-top:2px"><?= e($phone2) ?></a>
           </li>
           <?php if (setting('contact_email')): ?>

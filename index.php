@@ -207,7 +207,7 @@ include __DIR__ . '/includes/header.php';
       <div>
         <p class="eyebrow">ONE DAY · FIVE CATEGORIES · ONE TITLE</p>
         <h2 class="disp">Get your racket ready.</h2>
-        <p>Register on WhatsApp at 0320 2051914 or 0325 2804916, or online at apexcompetitions.org/table-tennis-league. Ask your sports department to confirm your referral and your place is set.</p>
+        <p>Register on WhatsApp at 0330 2051914 or 0325 2804916, or online at apexcompetitions.org/table-tennis-league. Ask your sports department to confirm your referral and your place is set.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <a class="btn btn-primary" href="competitions.php#register">Register Now</a>

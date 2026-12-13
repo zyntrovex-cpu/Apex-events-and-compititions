@@ -567,7 +567,7 @@ INSERT INTO `site_settings` (`setting_key`,`setting_value`,`setting_type`,`setti
 ('site_tagline','Creating Experiences. Managing Competitions. Celebrating Excellence.','text','general','Tagline',2),
 ('site_description','APEX Events & Competitions plans and manages events and competitions for schools, colleges, universities and educational institutions — inter-school and inter-college competitions, sports championships, ceremonies, festivals, exhibitions and seminars.','textarea','general','Site description',3),
 ('contact_email','info@apexcompetitions.org','email','contact','Contact email',10),
-('contact_phone','0320 2051914','text','contact','Contact phone',11),
+('contact_phone','0330 2051914','text','contact','Contact phone',11),
 ('contact_whatsapp','0325 2804916','text','contact','WhatsApp number',12),
 ('contact_address','[Street Address, City]','textarea','contact','Office address',13),
 ('contact_hours','Monday – Saturday, 9:00 am – 6:00 pm','text','contact','Office hours',14),

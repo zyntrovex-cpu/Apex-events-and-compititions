@@ -38,6 +38,8 @@ if (!function_exists('allowed_minimal_pages')) {
             'leagues.php',
             'community-card.php',
             'partner.php',
+            // All Karachi Table Tennis League 2026 — online registration form
+            'register-tt-league.php',
         ];
     }
 }
