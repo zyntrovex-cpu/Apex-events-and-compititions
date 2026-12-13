@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/config/app.php';
+freeze_if_minimal();
 
 $pageTitle = 'Our Services | Sports Leagues, Academic Competitions & Event Management | APEX';
 $pageDescription = 'Five ways APEX gets people playing: sports leagues, academic competitions, student resources, corporate events and full event management in Karachi.';

@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/config/app.php';
+freeze_if_minimal();
 
 $pageTitle = 'Event Management in Karachi | Ceremonies, Open Houses & Corporate Events | APEX';
 $pageDescription = "APEX plans and runs convocations, award ceremonies, seminars, exhibitions, admission campaigns, open houses and corporate events from first brief to final photo.";

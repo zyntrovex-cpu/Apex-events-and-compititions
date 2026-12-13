@@ -21,29 +21,20 @@ if (!function_exists('site_mode')) {
 
 if (!function_exists('allowed_minimal_pages')) {
     function allowed_minimal_pages(): array {
-        // Pages served in minimal mode. The original four stay, plus the
-        // five newer pages added when the APEX Company Profile content
-        // was integrated. The old register-university.php / register-
-        // college.php pages remain frozen (PDF-download flow replaces
-        // the online form).
+        // The six user-facing pages in the header menu, plus the
+        // registration form the "Register Now" button opens. Every
+        // other page file is left on disk so it can be re-enabled
+        // later by adding it back to this list or flipping site_mode
+        // to 'full'.
         return [
-            // Original four — unchanged
             'index.php',
             'competitions.php',
-            'about.php',
-            'contact.php',
-            // Added with the APEX Company Profile content
-            'services.php',
-            'event-management.php',
-            'leagues.php',
-            'community-card.php',
-            'partner.php',
-            // All Karachi Table Tennis League 2026 — online registration form
-            'register-tt-league.php',
-            // Downloads hub (registration-form PDF + FAQs)
-            'downloads.php',
-            // Upcoming Events — featured event + coming soon + past events
             'upcoming-events.php',
+            'about.php',
+            'downloads.php',
+            'contact.php',
+            // Supporting page kept live so the Register button works.
+            'register-tt-league.php',
         ];
     }
 }

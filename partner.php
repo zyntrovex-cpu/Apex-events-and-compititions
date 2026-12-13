@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/config/app.php';
+freeze_if_minimal();
 
 $pageTitle = 'Partner With APEX | Sponsorship & Brand Campaigns in Karachi';
 $pageDescription = 'Enter teams, host matches, sponsor an APEX league or run brand campaigns that reach students, parents and young professionals across Karachi.';

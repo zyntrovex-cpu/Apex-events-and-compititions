@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/config/app.php';
+freeze_if_minimal();
 
 $pageTitle = 'APEX Community Card | Training, Certificates & Discounts for Members';
 $pageDescription = "Join the APEX community. Card holders get free training, event and experience certificates, networking events, priority access and discounts at partner institutions and brands.";

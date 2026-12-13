@@ -169,7 +169,7 @@ $pastUniversities = ['IoBM','Salim Habib University','Usman Institute','SZABIST 
         <h2 style="margin:0 0 10px;color:var(--ivory);font:700 28px/1.2 Archivo,sans-serif">Want your university or college to host or join an APEX event?</h2>
         <p style="margin:0;color:var(--mist);font-size:15px;line-height:1.55">Become an APEX partner institute — bring our leagues to your campus and give your students one free entry per league.</p>
       </div>
-      <a class="btn btn-primary btn-lg" href="partner.php">Become a Partner</a>
+      <a class="btn btn-primary btn-lg" href="contact.php?subject=Partner%20institute%20enquiry">Become a Partner</a>
     </div>
   </div>
 </section>

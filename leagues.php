@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/config/app.php';
+freeze_if_minimal();
 
 $pageTitle = 'APEX Leagues & Events | Upcoming and Past Events in Karachi';
 $pageDescription = "See APEX's flagship leagues: Indoor Cricket, Indoor Futsal, Table Tennis and Padel. Register for the All Karachi Table Tennis League on 19 December 2026.";
