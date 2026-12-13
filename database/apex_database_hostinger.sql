@@ -591,7 +591,8 @@ INSERT INTO `site_settings` (`setting_key`,`setting_value`,`setting_type`,`setti
 INSERT INTO `navigation_items` (`label`,`url`,`location`,`sort_order`,`is_active`,`is_cta`) VALUES
 ('Home','index.php','header',1,1,0),
 ('Competition','competitions.php','header',2,1,0),
-('About','about.php','header',3,1,0),
+('Upcoming Events','upcoming-events.php','header',3,1,0),
+('About','about.php','header',4,1,0),
 ('Contact','contact.php','header',4,1,0),
 ('Events','events.php','header',5,0,0),
 ('APEX Card','apex-card.php','header',6,0,0),

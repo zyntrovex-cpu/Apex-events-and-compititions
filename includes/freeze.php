@@ -42,6 +42,8 @@ if (!function_exists('allowed_minimal_pages')) {
             'register-tt-league.php',
             // Downloads hub (registration-form PDF + FAQs)
             'downloads.php',
+            // Upcoming Events — featured event + coming soon + past events
+            'upcoming-events.php',
         ];
     }
 }
