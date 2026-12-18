@@ -6,8 +6,23 @@ $pageTitle = 'Make Your "I Will Be Attending" Post · APEX';
 $pageDescription = "Create your own 'I Will Be Attending' poster for the All Karachi Table Tennis League 2026. Add your photo, name, role and institute — the picture is drawn for you, ready to download, share, and send to the APEX team.";
 $pageSlug = 'make-your-post';
 
+// Cache-busters keyed on the file's mtime so the browser never serves
+// a stale copy of the stylesheet or script after a deploy.
+$cssVer = @filemtime(__DIR__ . '/assets/css/make-your-post.css') ?: time();
+$jsVer  = @filemtime(__DIR__ . '/assets/js/make-your-post.js')  ?: time();
+
 include __DIR__ . '/includes/header.php';
 ?>
+
+<!-- Defensive inline critical CSS: these two rules must be in effect
+     even if the external stylesheet is slow or cached stale, otherwise
+     the native file picker shows alongside the styled label. -->
+<style>
+  #myp-page .myp-photo input[type=file]{position:absolute !important;opacity:0 !important;width:1px !important;height:1px !important;overflow:hidden !important;pointer-events:none !important}
+  #myp-page .myp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,2.5vw,32px);align-items:start}
+  @media (max-width:980px){#myp-page .myp-grid{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="assets/css/make-your-post.css?v=<?= (int)$cssVer ?>">
 
 <section class="hero">
   <div class="hero-inner reveal">
@@ -126,4 +141,4 @@ include __DIR__ . '/includes/header.php';
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo+Black&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
-<script defer src="assets/js/make-your-post.js"></script>
+<script defer src="assets/js/make-your-post.js?v=<?= (int)$jsVer ?>"></script>
