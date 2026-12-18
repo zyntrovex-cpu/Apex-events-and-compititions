@@ -80,6 +80,7 @@ function admin_nav_link(string $pathUnderAdmin, string $label, string $icon = ''
       admin_nav_link('sponsorship/applications.php', 'Sponsorship Applications', '<path d="M12 2l9 4v6c0 5-4 9-9 10-5-1-9-5-9-10V6z"/>');
       admin_nav_link('trips/index.php', 'Trip Enquiries', '<circle cx="12" cy="10" r="3"/><path d="M12 22s-7-8-7-13a7 7 0 0 1 14 0c0 5-7 13-7 13z"/>');
       admin_nav_link('messages/index.php', 'Contact Messages', '<path d="M4 4h16v12H4z"/><polyline points="4 4 12 13 20 4"/>');
+      admin_nav_link('posts/index.php', 'Make Your Post', '<rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/>');
       ?>
 
       <h4>SITE</h4>

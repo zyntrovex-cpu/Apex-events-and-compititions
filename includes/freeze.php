@@ -33,8 +33,9 @@ if (!function_exists('allowed_minimal_pages')) {
             'about.php',
             'downloads.php',
             'contact.php',
-            // Supporting page kept live so the Register button works.
+            // Supporting pages kept live so the Register / Post buttons work.
             'register-tt-league.php',
+            'make-your-post.php',
         ];
     }
 }

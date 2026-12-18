@@ -11,7 +11,8 @@ function tbl(string $name): string {
         'partners','partner_categories','sponsorship_tiers','sponsorship_applications',
         'apex_card_types','apex_card_applications','proposal_enquiries','contact_messages',
         'trip_enquiries','faqs','team_members','testimonials','subscribers','media',
-        'site_settings','pages','navigation_items','social_links','admins'
+        'site_settings','pages','navigation_items','social_links','admins',
+        'event_posts'
     ];
     if (!in_array($name, $allowed, true)) {
         http_response_code(500); exit('Unknown table ' . e($name));
